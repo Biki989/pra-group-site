@@ -1,0 +1,3 @@
+Cormorant Garamond and Manrope are licensed under the SIL Open Font License 1.1.
+Full licence texts: https://github.com/google/fonts/tree/main/ofl/cormorantgaramond and https://github.com/google/fonts/tree/main/ofl/manrope
+All photographs and videos are AI-generated conceptual visualizations created for this proposal.

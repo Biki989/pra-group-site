@@ -1,0 +1,2189 @@
+﻿<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#211C19">
+<title>PRA Group, Guwahati — Spaces You Can Feel (unofficial concept)</title>
+<meta name="description" content="A private, unofficial concept proposal showing how PRA Group, Christian Basti, Guwahati could present its work online.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23211C19'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-style='italic' font-size='17' fill='%23F5F3EF' text-anchor='middle'%3Edc%3C/text%3E%3C/svg%3E">
+<style>
+/* ==========================================================================
+   PRA Group — concept proposal site
+   Palette: espresso #211C19 · porcelain #F5F3EF · walnut #594235 · bronze #A18B70
+   ========================================================================== */
+
+/* ---------- fonts (embedded by the build script) ---------- */
+@font-face{font-family:"Cormorant Garamond";src:url('assets/cormorant-garamond-latin-wght-normal.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url('assets/cormorant-garamond-latin-wght-italic.woff2') format('woff2');font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Manrope";src:url('assets/manrope-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-style:normal;font-display:swap}
+
+/* ---------- tokens ---------- */
+:root{
+  --espresso:#211C19; --espresso-2:#2A2420; --espresso-3:#15110F;
+  --porcelain:#F5F3EF; --paper-2:#ECE7DF;
+  --walnut:#594235; --bronze:#A18B70; --bronze-2:#C6B59B;
+  --bronze-ink:#755D42; /* bronze darkened for small text on light grounds: 5.6:1 on porcelain */
+  --ink:#211C19; --ink-2:rgba(33,28,25,.8); --ink-3:rgba(33,28,25,.64);
+  --milk:#F5F3EF; --milk-2:rgba(245,243,239,.82); --milk-3:rgba(245,243,239,.64);
+  --line:rgba(33,28,25,.18); --line-l:rgba(245,243,239,.2);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --gutter:clamp(20px,5.5vw,32px);
+  --topbar-h:60px;
+  --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
+  --safe-l:env(safe-area-inset-left,0px); --safe-r:env(safe-area-inset-right,0px);
+  --ease:cubic-bezier(.22,.61,.36,1); --ease-out:cubic-bezier(.16,1,.3,1);
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--espresso);scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);background:var(--porcelain);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+h1,h2,h3,h4,p,figure,blockquote,dl,dd,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+em{font-style:italic}
+img,video,picture{display:block;max-width:100%}
+picture{display:contents}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation;-webkit-appearance:none;appearance:none}
+button,input,select,textarea{font-family:inherit}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;top:calc(8px + var(--safe-t));left:8px;z-index:200;padding:12px 16px;background:var(--porcelain);color:var(--ink);font-size:14px;transform:translateY(-160%);transition:transform .2s}
+.skip:focus{transform:none}
+[hidden]{display:none!important}
+html.is-locked,html.is-locked body{overflow:hidden}
+.fill{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* ---------- type ---------- */
+.display-1,.display-2,.display-3{font-family:var(--serif);font-weight:300;letter-spacing:-.015em}
+.display-1{font-size:clamp(3.4rem,15vw,8rem);line-height:.93}
+.display-2{font-size:clamp(2.5rem,10.6vw,4.5rem);line-height:.98}
+.display-3{font-size:clamp(2.1rem,8.6vw,3.4rem);line-height:1}
+.lead{font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,5.4vw,1.75rem);line-height:1.32;letter-spacing:-.005em}
+.eyebrow{font-size:.6875rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;line-height:1.4}
+.meta{font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;line-height:1.5}
+.body-copy{font-size:1rem;line-height:1.7;color:var(--ink-2)}
+.body-copy+p{margin-top:1em}
+.on-dark .body-copy,.on-dark p{color:var(--milk-2)}
+.num{font-family:var(--serif);font-weight:400;font-variant-numeric:tabular-nums lining-nums}
+
+/* section header */
+.sec{position:relative;padding:clamp(72px,20vw,120px) var(--gutter) calc(var(--safe-b) + clamp(72px,20vw,120px))}
+.sec--dark{background:var(--espresso);color:var(--milk);--bronze-text:var(--bronze)}
+.sec--paper{background:var(--porcelain)}
+.sec--paper2{background:var(--paper-2)}
+.sec--grain::before{content:"";position:absolute;inset:0;background:var(--grain) repeat;background-size:180px;opacity:.05;pointer-events:none}
+.sec>*{position:relative}
+.sec-head{display:grid;gap:18px;margin-bottom:clamp(36px,10vw,64px)}
+.sec-head .eyebrow{color:var(--bronze-text,var(--bronze-ink));display:flex;align-items:center;gap:14px}
+.sec-head .eyebrow::before{content:"";width:28px;height:1px;background:var(--bronze);flex:none}
+.sec-head p.intro{max-width:34em;font-size:.9375rem;line-height:1.65;color:var(--ink-2)}
+.sec--dark .sec-head p.intro{color:var(--milk-2)}
+
+/* reveal utilities */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.reveal.in{opacity:1;transform:none}
+.lines{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.lines>span{display:block;transform:translateY(112%);transition:transform 1.05s var(--ease-out)}
+.lines:nth-child(2)>span{transition-delay:.09s}.lines:nth-child(3)>span{transition-delay:.18s}
+.in .lines>span,.lines.in>span{transform:none}
+.mreveal{position:relative;overflow:hidden;clip-path:inset(100% 0 0 0)}
+.mreveal img,.mreveal video{transform:translate3d(0,var(--py,0px),0) scale(1.14);transition:transform 1.7s var(--ease-out)}
+.mreveal.in{clip-path:inset(0)}
+.mreveal.in img,.mreveal.in video{transform:scale(1)}
+.no-js .reveal,.no-js .lines>span,.no-js .mreveal{opacity:1;transform:none;clip-path:none}
+.no-js .mreveal img{transform:none}
+.no-js .opening{display:none}
+section[id],footer[id]{scroll-margin-top:calc(var(--topbar-h) + var(--safe-t))}
+/* video sits over its still and fades in only once a frame is really showing */
+.hero__media video,.walk video,.scene video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s var(--ease)}
+.hero__media video.is-playing,.walk video.is-playing,.scene video.is-playing{opacity:1}
+.tapplay{position:absolute;left:50%;bottom:calc(18px + var(--safe-b));transform:translateX(-50%);z-index:3;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border:1px solid var(--line-l);border-radius:999px;background:rgba(21,17,15,.6);color:var(--porcelain);font-size:.6875rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;backdrop-filter:none}
+.tapplay::before{content:"";width:0;height:0;border-left:7px solid var(--porcelain);border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.walk .tapplay{bottom:52px}
+.no-js video{display:none}
+
+/* tags */
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:.625rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1.3;padding:6px 10px 6px 9px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);white-space:nowrap}
+.tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--bronze);flex:none}
+.tag--verified::before{background:#6F8F7A}
+.on-dark .tag{border-color:var(--line-l);color:var(--milk-2)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border:1px solid var(--line-l);border-radius:2px;font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--milk);background:transparent;transition:background .3s var(--ease),color .3s var(--ease),transform .2s var(--ease)}
+.btn:active{transform:scale(.98)}
+.btn--solid{background:var(--porcelain);color:var(--ink);border-color:var(--porcelain)}
+.btn--line{border-color:var(--line);color:var(--ink)}
+.link-arrow{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:.8125rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.link-arrow svg{width:18px;height:18px;flex:none;transition:transform .35s var(--ease)}
+.link-arrow:active svg{transform:translateX(4px)}
+
+/* ============ top bar ============ */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;height:calc(var(--topbar-h) + var(--safe-t));padding:var(--safe-t) calc(var(--gutter) + var(--safe-r)) 0 calc(var(--gutter) + var(--safe-l));display:flex;align-items:center;justify-content:space-between;color:var(--milk);transition:color .45s var(--ease),background-color .45s var(--ease)}
+.topbar::before{content:"";position:absolute;inset:0;background:var(--espresso);opacity:0;transition:opacity .45s var(--ease);z-index:-1}
+.topbar.is-light{color:var(--ink)}
+.topbar.is-solid::before{opacity:1}
+.topbar.is-light.is-solid::before{background:var(--porcelain)}
+.topbar.is-hidden{transform:translateY(-110%)}
+.topbar.is-menu{z-index:95;color:var(--milk)}
+.topbar.is-menu::before{opacity:0}
+.topbar{transition:color .45s var(--ease),transform .5s var(--ease)}
+.brand{display:inline-flex;align-items:baseline;gap:10px;min-height:44px}
+.brand__name{font-family:var(--serif);font-weight:400;font-size:1.2rem;letter-spacing:.005em;line-height:1}
+.brand__city{font-size:.625rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;opacity:.72;display:none}
+@media (min-width:430px){.brand__city{display:inline}}
+.topbar__right{display:flex;align-items:center;gap:10px}
+.pill{position:relative;display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid currentColor;border-radius:999px;font-size:.625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;opacity:.85;transition:opacity .3s,transform .2s}
+.pill::after{content:"";position:absolute;inset:-5px -4px} /* generous touch area around a slim pill */
+.pill:active{transform:scale(.96);opacity:1}
+.burger{position:relative;width:44px;height:44px;margin-right:-8px;display:grid;place-items:center}
+.burger span{position:absolute;left:11px;width:22px;height:1.5px;background:currentColor;transition:transform .45s var(--ease),top .45s var(--ease)}
+.burger span:first-child{top:18px}.burger span:last-child{top:25px}
+.burger[aria-expanded="true"] span:first-child{top:21px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:last-child{top:21px;transform:rotate(-45deg)}
+
+/* ============ opening sequence ============ */
+.opening{position:fixed;inset:0;z-index:120;background:var(--espresso-3);display:grid;place-items:center;overflow:hidden;color:var(--porcelain)}
+.opening__mark{position:relative;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,8.6vw,3.4rem);letter-spacing:.01em;line-height:1;padding:.2em .1em}
+.opening__base{display:block;color:rgba(245,243,239,.1)}
+.opening__lit{position:absolute;inset:.2em .1em;display:block;color:var(--porcelain);clip-path:inset(0 100% 0 0)}
+.opening__shaft{position:absolute;top:-40%;left:30%;width:min(70vw,360px);height:190%;background:#F1E3CC;opacity:0;filter:blur(18px);transform:rotate(16deg) translateX(-60%) scaleX(.04);transform-origin:50% 50%}
+.opening__sub{position:absolute;left:0;right:0;top:calc(50% + clamp(2.6rem,11vw,4.4rem));text-align:center;font-size:.6875rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--bronze-2);opacity:0}
+.opening.run .opening__shaft{animation:shaft 1.9s var(--ease) forwards}
+.opening.run .opening__lit{animation:lit 1.5s .25s var(--ease) forwards}
+.opening.run .opening__sub{animation:fadein .8s 1.25s var(--ease) forwards}
+.opening.done{animation:fadeout .9s var(--ease) forwards}
+@keyframes shaft{0%{opacity:0;transform:rotate(16deg) translateX(-70%) scaleX(.04)}35%{opacity:.75}100%{opacity:0;transform:rotate(16deg) translateX(0) scaleX(1)}}
+@keyframes lit{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fadeout{to{opacity:0;visibility:hidden}}
+
+/* ============ hero ============ */
+.hero{position:relative;min-height:100vh;min-height:100svh;background:var(--espresso);color:var(--porcelain);overflow:hidden}
+.hero__media{position:absolute;inset:0;overflow:hidden}
+.hero__media::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(21,17,15,.5) 0%,rgba(21,17,15,.08) 30%,rgba(21,17,15,0) 55%,rgba(21,17,15,.55) 100%);pointer-events:none}
+.hero__title{position:absolute;left:calc(var(--gutter) + var(--safe-l));right:calc(var(--gutter) + var(--safe-r));top:calc(var(--topbar-h) + var(--safe-t) + clamp(26px,7svh,70px));z-index:2}
+.hero__eyebrow{color:var(--bronze-2);margin-bottom:clamp(14px,3.5vw,22px)}
+.hero__h{white-space:nowrap}
+[data-fit] .lines>span{white-space:nowrap}
+.contact__head .lines>span{transform:translateY(112%);transition:transform 1.05s var(--ease-out)}
+.contact__head .reveal.in .lines>span,.contact__head.in .lines>span{transform:none}
+.contact__head .lines:nth-child(2)>span{transition-delay:.09s}.contact__head .lines:nth-child(3)>span{transition-delay:.18s}
+.hero__support{margin-top:clamp(16px,4.5vw,26px);font-size:.9375rem;line-height:1.5;color:var(--milk-2);max-width:20em}
+.hero__support small{display:block;margin-top:10px;font-size:.6875rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze-2)}
+.hero__support small button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;min-height:44px;display:inline-flex;align-items:center;border-bottom:1px solid rgba(198,181,155,.5);transition:color .3s,border-color .3s}
+.hero__support small button:active{color:var(--porcelain);border-color:var(--porcelain)}
+.hero__title .lines>span{transform:translateY(112%)}
+.hero__title .hero__support{opacity:0;transform:translateY(14px);transition:opacity 1s var(--ease-out) .35s,transform 1s var(--ease-out) .35s}
+.hero.is-ready .lines>span{transform:none}
+.hero.is-ready .hero__support{opacity:1;transform:none}
+.no-js .hero .lines>span{transform:none}.no-js .hero__support{opacity:1;transform:none}
+.scroll-cue{position:absolute;left:50%;bottom:calc(22px + var(--safe-b));transform:translateX(-50%);z-index:2;display:inline-flex;flex-direction:column;align-items:center;gap:10px;min-width:44px;min-height:44px;justify-content:flex-end;color:var(--milk-2);opacity:0;transition:opacity 1s var(--ease-out) .9s}
+.hero.is-ready .scroll-cue{opacity:1}
+.no-js .scroll-cue{opacity:1}
+.scroll-cue__line{position:relative;width:1px;height:52px;background:rgba(245,243,239,.28);overflow:hidden}
+.scroll-cue__dot{position:absolute;left:-1.5px;top:0;width:4px;height:14px;border-radius:2px;background:var(--porcelain);animation:cue 2.1s var(--ease) infinite}
+.scroll-cue__label{font-size:.625rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase}
+@keyframes cue{0%{transform:translateY(-16px);opacity:0}25%{opacity:1}75%{opacity:1}100%{transform:translateY(56px);opacity:0}}
+
+/* ============ journey ============ */
+.journey{position:relative;background:var(--espresso);color:var(--porcelain)}
+.journey__intro{display:grid;gap:18px;padding:clamp(64px,17vw,104px) calc(var(--gutter) + var(--safe-r)) clamp(40px,10vw,64px) calc(var(--gutter) + var(--safe-l))}
+.journey__intro>p:not(.eyebrow):not(.meta){font-size:.9375rem;line-height:1.65;color:var(--milk-2);max-width:30em}
+.journey__intro .eyebrow{color:var(--bronze-2)}
+.journey__intro .meta{color:var(--milk-3)}
+.js .journey__track{height:calc(var(--scenes) * 125vh);height:calc(var(--scenes) * 125svh)}
+.js .journey__stage{position:-webkit-sticky;position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.scene{position:relative;height:100vh;height:100svh;overflow:hidden;margin:0}
+.js .scene{position:absolute;inset:0;height:auto;will-change:transform,clip-path}
+.js .scene:nth-child(n+2){visibility:hidden}
+.scene img,.scene video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene img,.scene video{transform:scale(var(--zoom,1));transform-origin:50% 56%;will-change:transform}
+.scene__veil,.scene__door{position:absolute;inset:0;z-index:1;opacity:0;pointer-events:none}
+.scene__veil{background:var(--espresso-3)}
+.scene__door{inset:auto;box-shadow:0 0 0 200vmax var(--espresso-3)}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,17,15,.78) 0%,rgba(21,17,15,.1) 42%,rgba(21,17,15,0) 60%);pointer-events:none}
+.scene__caption{position:absolute;left:calc(var(--gutter) + var(--safe-l));right:calc(var(--gutter) + var(--safe-r) + 26px);bottom:calc(30px + var(--safe-b));z-index:2;text-shadow:0 1px 22px rgba(21,17,15,.6)}
+.scene__caption>*{opacity:0;transform:translateY(16px);transition:opacity .75s var(--ease-out),transform .75s var(--ease-out)}
+.scene__caption>*:nth-child(2){transition-delay:.07s}
+.scene__caption>*:nth-child(3){transition-delay:.14s}
+.scene.is-active .scene__caption>*{opacity:1;transform:none}
+.no-js .scene__caption>*{opacity:1;transform:none}
+.scene__kicker{display:flex;align-items:baseline;gap:12px;font-size:.6875rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze-2)}
+.scene__kicker .num{font-size:1.25rem;letter-spacing:0;text-transform:none;color:var(--porcelain)}
+.scene__name{font-family:var(--serif);font-weight:300;font-size:clamp(2.2rem,9vw,3.6rem);line-height:1;margin-top:6px;letter-spacing:-.01em}
+.scene__line{margin-top:10px;font-size:.9375rem;line-height:1.55;color:var(--milk-2);max-width:24em}
+.journey__rail{position:absolute;right:calc(12px + var(--safe-r));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:3}
+.journey__tick{display:block;width:12px;height:2px;background:rgba(245,243,239,.34);transition:width .5s var(--ease),background .5s var(--ease)}
+.journey__tick.is-on{width:28px;background:var(--porcelain)}
+.journey__hint{position:absolute;left:50%;bottom:calc(22px + var(--safe-b));transform:translateX(-50%);z-index:3;font-size:.625rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--milk-2);transition:opacity .6s var(--ease)}
+.journey__hint::after{content:"";display:block;width:1px;height:30px;margin:8px auto 0;background:rgba(245,243,239,.4)}
+.journey.is-past .journey__hint{opacity:0}
+
+/* ============ studio (philosophy) ============ */
+.studio__grid{display:grid;grid-template-columns:repeat(12,1fr);row-gap:clamp(28px,8vw,44px)}
+.studio__fig{grid-column:1 / span 10;aspect-ratio:3/4;overflow:hidden}
+.studio__fig img{width:100%;height:100%;object-fit:cover}
+.studio__text{grid-column:3 / span 10;background:var(--porcelain);padding:clamp(18px,5vw,28px) 0 0 clamp(18px,5vw,28px);margin-top:-14%;position:relative;z-index:1}
+.studio__text--a{grid-row:2}
+.studio__fig--b{grid-column:1 / -1;aspect-ratio:4/5;margin-left:calc(var(--gutter) * -1);margin-right:calc(var(--gutter) * -1);width:auto}
+.studio__quote{grid-column:2 / span 10;padding-top:22px;border-top:1px solid var(--bronze);font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.5rem,6.2vw,2.1rem);line-height:1.25;letter-spacing:-.005em}
+.studio__fig--c{grid-column:5 / span 8;aspect-ratio:1/1}
+.principles{grid-column:1 / -1;margin-top:clamp(12px,4vw,28px)}
+.principles li{display:grid;grid-template-columns:44px 1fr;column-gap:12px;padding:20px 0;border-top:1px solid var(--line)}
+.principles li:last-child{border-bottom:1px solid var(--line)}
+.principles .num{grid-row:1 / span 2;color:var(--bronze-ink);font-size:1.125rem}
+.principles h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1}
+.principles p{grid-column:2;font-size:.9375rem;line-height:1.6;color:var(--ink-2);margin-top:6px}
+
+/* ============ work (featured interiors) ============ */
+.work__list{display:grid;row-gap:clamp(56px,16vw,96px)}
+.entry__link{display:block;position:relative}
+.entry__media{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--espresso-2)}
+.entry__media img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease-out)}
+.entry__link:active .entry__media img{transform:scale(1.03)}
+.entry--inset .entry__media{width:88%;margin-left:12%}
+.entry--inset-l .entry__media{width:88%;margin-right:12%}
+.entry--full .entry__media{margin-left:calc(var(--gutter) * -1);margin-right:calc(var(--gutter) * -1);width:auto}
+.entry__info{position:relative;margin-top:-52px;padding:0 0 0 clamp(14px,4vw,24px);z-index:1}
+.entry__num{position:absolute;right:0;top:-64px;font-family:var(--serif);font-weight:300;font-size:clamp(4.6rem,20vw,7.5rem);line-height:1;color:var(--porcelain);opacity:.9;letter-spacing:-.03em;text-shadow:0 2px 30px rgba(21,17,15,.5)}
+.entry--inset-l .entry__num{right:12%}
+.entry__title{display:inline-block;font-family:var(--serif);font-weight:300;font-size:clamp(2rem,8.4vw,3.4rem);line-height:1;letter-spacing:-.01em;background:var(--espresso);padding:8px 16px 10px 0}
+.entry__meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:12px;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--milk-2)}
+.entry__meta span+span::before{content:"·";margin-right:16px;color:var(--bronze)}
+.entry__tag{margin-top:14px}
+.entry__cta{margin-top:14px}
+
+/* archive plate for the verified record */
+.plate{aspect-ratio:4/5;display:grid;place-items:center;padding:clamp(20px,6vw,40px);background:var(--walnut);position:relative;overflow:hidden}
+.plate::before{content:"";position:absolute;inset:0;background:var(--grain);background-size:180px;opacity:.12}
+.plate__paper{position:relative;width:100%;max-width:360px;background:#F3EDE1;color:#2B2521;padding:clamp(22px,6.5vw,36px) clamp(18px,5.5vw,30px);box-shadow:0 30px 60px rgba(21,17,15,.45);transform:rotate(-1.2deg)}
+.plate__mark{font-family:var(--sans);font-weight:500;font-size:1.05rem;letter-spacing:.01em;line-height:1.2}
+.plate__role{margin-top:6px;font-size:.6rem;font-weight:700;letter-spacing:.1em;line-height:1.4}
+.plate__addr{font-size:.56rem;font-weight:600;letter-spacing:.08em;line-height:1.4;color:rgba(43,37,33,.78)}
+.plate__rule{height:1px;background:rgba(43,37,33,.35);margin:18px 0 16px}
+.plate__title{font-family:var(--serif);font-weight:600;font-size:1.05rem;line-height:1.3;letter-spacing:.01em;text-transform:uppercase}
+.plate__foot{display:flex;justify-content:space-between;gap:12px;margin-top:22px;font-size:.56rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(43,37,33,.7)}
+
+.case__cover--plate,.case__next--plate{background:var(--walnut)}
+.case__cover--plate::before,.case__next--plate::before{content:"";position:absolute;inset:0;background:var(--grain);background-size:180px;opacity:.12}
+.case__cover--plate .plate,.case__next--plate .plate{position:absolute;left:50%;aspect-ratio:auto;width:min(78vw,340px);padding:0;background:none;place-items:start center}
+.case__cover--plate .plate{top:calc(var(--topbar-h) + var(--safe-t) + 6svh);transform:translateX(-50%) rotate(-1.6deg)}
+.case__next--plate .plate{top:clamp(40px,12svh,120px);transform:translateX(-50%) rotate(1.4deg)}
+.case__cover--plate .plate__paper,.case__next--plate .plate__paper{max-width:none;transform:none}
+.case__cover--plate::after{background:linear-gradient(to top,rgba(21,17,15,.92) 0%,rgba(21,17,15,.3) 44%,rgba(21,17,15,.4) 100%)}
+
+/* ============ compare (before / after) ============ */
+.ba{max-width:560px;margin:0 auto}
+.ba__frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--espresso-2);touch-action:pan-y;border-radius:2px;user-select:none;-webkit-user-select:none}
+.ba__frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba__after{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x,50%)) 0 0);will-change:clip-path}
+.ba__label{position:absolute;top:16px;font-size:.625rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;padding:6px 10px;background:rgba(21,17,15,.62);color:var(--porcelain);border-radius:2px;z-index:2}
+.ba__label--before{left:16px}.ba__label--after{right:16px}
+.ba__handle{position:absolute;top:0;bottom:0;left:var(--x,50%);width:44px;margin-left:-22px;z-index:3;display:grid;place-items:center;cursor:ew-resize;touch-action:none}
+.ba__handle::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:1.5px;margin-left:-.75px;background:var(--porcelain);box-shadow:0 0 0 .5px rgba(21,17,15,.25)}
+.ba__knob{position:relative;width:52px;height:52px;border-radius:50%;background:var(--porcelain);color:var(--ink);display:grid;place-items:center;font-size:.6875rem;font-weight:700;letter-spacing:.05em;box-shadow:0 8px 24px rgba(21,17,15,.35);transition:transform .25s var(--ease)}
+.ba__knob svg{width:26px;height:26px}
+.ba.is-dragging .ba__knob{transform:scale(1.1)}
+.ba__hint{margin-top:16px;text-align:center;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+
+/* ============ materials ============ */
+.rail{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:6px calc(var(--gutter) + var(--safe-r)) 24px calc(var(--gutter) + var(--safe-l));margin:0 calc(var(--gutter) * -1);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.tile{position:relative;flex:0 0 min(66vw,300px);aspect-ratio:3/4;overflow:hidden;scroll-snap-align:start;border-radius:2px;text-align:left;background:var(--espresso-2);transition:transform .35s var(--ease)}
+.tile:active{transform:scale(.985)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease-out)}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,17,15,.78) 0%,rgba(21,17,15,0) 52%)}
+.tile__text{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;color:var(--porcelain)}
+.tile__idx{font-size:.625rem;font-weight:600;letter-spacing:.22em;color:var(--bronze-2)}
+.tile__name{display:block;font-family:var(--serif);font-weight:300;font-size:2rem;line-height:1;margin-top:4px;letter-spacing:-.01em}
+.tile__hint{display:block;margin-top:6px;font-size:.625rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--milk-2)}
+.rail-note{margin-top:6px;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--milk-3)}
+
+/* ============ services accordion ============ */
+.acc{border-top:1px solid var(--line)}
+.acc__item{border-bottom:1px solid var(--line)}
+.acc__head{display:grid;grid-template-columns:44px 1fr 44px;align-items:start;width:100%;min-height:88px;padding:22px 0;text-align:left;column-gap:6px}
+.acc__num{padding-top:8px;font-family:var(--serif);font-size:1.125rem;color:var(--bronze-ink)}
+.acc__title{font-family:var(--serif);font-weight:400;font-size:clamp(1.7rem,7vw,2.4rem);line-height:1.05;letter-spacing:-.005em}
+.acc__sub{grid-column:2;margin-top:6px;font-size:.875rem;line-height:1.5;color:var(--ink-2)}
+.acc__icon{grid-column:3;grid-row:1 / span 2;justify-self:end;width:44px;height:44px;display:grid;place-items:center}
+.acc__icon::before,.acc__icon::after{content:"";position:absolute;width:16px;height:1.5px;background:var(--ink);transition:transform .5s var(--ease)}
+.acc__icon::after{transform:rotate(90deg)}
+.acc__icon{position:relative}
+.acc__item.is-open .acc__icon::after{transform:rotate(0)}
+.acc__panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .65s var(--ease-out)}
+.acc__item.is-open .acc__panel{grid-template-rows:1fr}
+.acc__inner{overflow:hidden;min-height:0}
+.acc__content{padding:4px 0 30px;display:grid;gap:20px}
+.acc__fig{aspect-ratio:16/10;overflow:hidden}
+.acc__fig img{width:100%;height:100%;object-fit:cover}
+.acc__content p{font-size:.9375rem;line-height:1.65;color:var(--ink-2);max-width:36em}
+.no-js .acc__panel{grid-template-rows:1fr}
+
+/* ============ process (design journey) ============ */
+.steps{position:relative;padding-left:30px}
+.steps::before{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:1px;background:var(--line)}
+.steps::after{content:"";position:absolute;left:8px;top:12px;bottom:12px;width:1px;background:var(--bronze);transform:scaleY(var(--p,0));transform-origin:top}
+.steps__line{position:absolute;left:8px;top:12px;bottom:12px;width:1px;background:var(--bronze);transform:scaleY(0);transform-origin:top}
+.step{position:relative;display:grid;row-gap:18px;padding-bottom:clamp(48px,14vw,80px)}
+.step:last-child{padding-bottom:0}
+.step__node{position:absolute;left:-27px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--porcelain);border:1px solid var(--bronze);box-shadow:0 0 0 5px var(--paper-2)}
+.step__kicker{display:flex;align-items:baseline;gap:14px}
+.step__kicker .num{font-size:2.4rem;line-height:1;color:var(--bronze-ink)}
+.step__kicker .eyebrow{color:var(--ink-3);align-self:center}
+.step h3{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,8.6vw,3.4rem);line-height:1;letter-spacing:-.01em;margin-top:4px}
+.step p{margin-top:12px;font-size:.9375rem;line-height:1.65;color:var(--ink-2);max-width:26em}
+.step__fig{width:84%;aspect-ratio:4/5;overflow:hidden;margin-top:6px}
+.step__fig img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.step:nth-child(even) .step__fig{margin-left:16%}
+.step:nth-child(even) .step__text{padding-left:10%}
+
+/* ============ contact ============ */
+.contact{position:relative;overflow:hidden;background:var(--espresso-3);color:var(--milk);padding:calc(var(--topbar-h) + clamp(72px,20vw,120px) + var(--safe-t)) calc(var(--gutter) + var(--safe-r)) calc(var(--safe-b) + 72px) calc(var(--gutter) + var(--safe-l))}
+.contact__bg{position:absolute;inset:0;overflow:hidden}
+.contact__bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.contact__bg::after{content:"";position:absolute;inset:0;background:rgba(21,17,15,.62)}
+.contact__inner{position:relative;display:grid;gap:clamp(32px,9vw,56px)}
+.contact__head{display:grid;gap:18px}
+.contact__head .eyebrow{color:var(--bronze-2);display:flex;align-items:center;gap:14px}
+.contact__head .eyebrow::before{content:"";width:28px;height:1px;background:var(--bronze-2)}
+.contact__head p{font-size:.9375rem;line-height:1.6;color:var(--milk-2);max-width:26em}
+.contact__card{background:var(--espresso-2);padding:clamp(22px,6vw,32px);display:grid;gap:22px;font-style:normal;border:1px solid var(--line-l)}
+.contact__card dl{display:grid;grid-template-columns:88px 1fr;row-gap:14px;column-gap:12px;font-size:.9375rem;line-height:1.55}
+.contact__card dt{font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze-2);padding-top:5px}
+.contact__card dd a{display:inline-flex;align-items:center;min-height:44px;border-bottom:1px solid var(--line-l);transition:border-color .3s}
+.contact__card dd a:active{border-color:var(--porcelain)}
+.contact__actions{display:grid;gap:10px}
+.contact__fine{font-size:.75rem;line-height:1.5;color:var(--milk-3)}
+.form{background:var(--porcelain);color:var(--ink);padding:clamp(22px,6vw,32px);display:grid;gap:18px}
+.form__title{font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,8vw,2.6rem);line-height:1;letter-spacing:-.01em}
+.form__note{font-size:.75rem;line-height:1.5;color:var(--ink-3);margin-top:-8px}
+.field{display:grid;gap:6px}
+.field label{font-size:.6875rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2)}
+.field input,.field select,.field textarea{width:100%;min-height:50px;padding:12px 14px;font-size:16px;line-height:1.4;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:2px;-webkit-appearance:none;appearance:none;transition:border-color .25s}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--walnut)}
+.field.is-invalid input,.field.is-invalid textarea,.field.is-invalid select{border-color:#9B3B2E}
+.field__error{font-size:.75rem;line-height:1.4;color:#9B3B2E;min-height:1em}
+.select{position:relative}
+.select::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.select select{padding-right:40px}
+.form__submit{justify-self:start}
+.form__fine{font-size:.75rem;line-height:1.5;color:var(--ink-3)}
+.form__done{background:var(--porcelain);color:var(--ink);padding:clamp(22px,6vw,32px);display:grid;gap:14px;justify-items:start}
+.form__done h3{font-family:var(--serif);font-weight:300;font-size:clamp(1.9rem,8vw,2.6rem);line-height:1.05}
+.form__done p{font-size:.9375rem;line-height:1.6;color:var(--ink-2)}
+.form__done a{display:inline-flex;align-items:center;min-height:44px;border-bottom:1px solid var(--line)}
+
+/* ============ footer ============ */
+.foot{background:var(--espresso-3);color:var(--milk-2);padding:40px calc(var(--gutter) + var(--safe-r)) calc(28px + var(--safe-b)) calc(var(--gutter) + var(--safe-l));display:grid;gap:22px;font-size:.8125rem;line-height:1.6;border-top:1px solid var(--line-l)}
+.foot__brand{font-family:var(--serif);font-weight:400;font-size:1.4rem;color:var(--porcelain);line-height:1}
+.foot__grid{display:grid;gap:18px}
+.foot a{border-bottom:1px solid var(--line-l)}
+.foot__links{display:flex;flex-wrap:wrap;gap:10px 22px}
+.foot__links button,.foot__links a{min-height:44px;display:inline-flex;align-items:center;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--porcelain);border:0}
+.foot__fine{font-size:.75rem;line-height:1.55;color:var(--milk-3)}
+.foot__more{display:flex;width:fit-content;min-height:44px;align-items:center;margin-top:4px;font:inherit;letter-spacing:inherit;color:var(--porcelain);border-bottom:1px solid var(--line-l)}
+.foot__links button{border-bottom:0}
+
+/* ============ menu overlay ============ */
+.menu{position:fixed;inset:0;z-index:90;background:var(--espresso-3);color:var(--porcelain);overflow:hidden;opacity:0;transition:opacity .45s var(--ease);padding:calc(var(--topbar-h) + var(--safe-t) + 10px) calc(var(--gutter) + var(--safe-r)) calc(24px + var(--safe-b)) calc(var(--gutter) + var(--safe-l));display:flex;flex-direction:column;touch-action:none}
+.menu:not(.is-open){pointer-events:none}
+.menu.is-open{opacity:1}
+.menu__bg{position:absolute;inset:0;overflow:hidden;opacity:.22;pointer-events:none}
+.menu__bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.1);transition:transform 1.6s var(--ease-out)}
+.menu.is-open .menu__bg img{transform:scale(1)}
+.menu__list{position:relative;margin:auto 0;display:grid;gap:2px}
+.menu__link{display:flex;align-items:baseline;gap:18px;min-height:64px;padding:6px 0;font-family:var(--serif);font-weight:300;font-size:clamp(2.6rem,11.5vw,4.4rem);line-height:1;letter-spacing:-.01em;opacity:0;transform:translateY(26px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out),color .3s}
+.menu__num{font-family:var(--sans);font-size:.6875rem;font-weight:600;letter-spacing:.2em;color:var(--bronze-2);min-width:26px}
+.menu.is-open .menu__link{opacity:1;transform:none}
+.menu.is-open .menu__link:nth-child(1){transition-delay:.08s}.menu.is-open .menu__link:nth-child(2){transition-delay:.14s}.menu.is-open .menu__link:nth-child(3){transition-delay:.2s}.menu.is-open .menu__link:nth-child(4){transition-delay:.26s}.menu.is-open .menu__link:nth-child(5){transition-delay:.32s}
+.menu__link em{font-weight:300;font-style:italic;color:var(--bronze-2)}
+.menu__foot{position:relative;display:grid;gap:8px;font-size:.8125rem;line-height:1.55;color:var(--milk-2);opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease-out) .38s,transform .6s var(--ease-out) .38s}
+.menu.is-open .menu__foot{opacity:1;transform:none}
+.menu__foot a{border-bottom:1px solid var(--line-l)}
+.menu__fine{font-size:.6875rem;color:var(--milk-3)}
+
+/* ============ case study views ============ */
+.case{position:fixed;inset:0;z-index:100;background:var(--espresso);color:var(--porcelain);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;opacity:0;transition:opacity .5s var(--ease);padding-left:var(--safe-l);padding-right:var(--safe-r)}
+.case:not(.is-open){pointer-events:none}
+.case.is-open{opacity:1}
+.no-js .case{position:static;opacity:1;overflow:visible;padding:0}
+.no-js .case__bar{display:none}
+.no-js .case__cover,.no-js .case__next{margin-top:0}
+.no-js .case__cover-text,.no-js .case__next-text{opacity:1;transform:none}
+.no-js .case__cover img{transform:none}
+.case__bar{position:-webkit-sticky;position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:var(--safe-t) calc(var(--gutter) - 12px) 10px;background:linear-gradient(to bottom,var(--espresso) 30%,rgba(33,28,25,0));height:calc(var(--topbar-h) + var(--safe-t))}
+.case__back{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--porcelain)}
+.case__back svg{width:18px;height:18px}
+.case__count{padding-right:12px;font-size:.6875rem;font-weight:600;letter-spacing:.2em;color:var(--bronze-2)}
+.case__cover{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;margin-top:calc(-1 * (var(--topbar-h) + var(--safe-t))));display:flex;align-items:flex-end}
+.case__cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.8s var(--ease-out)}
+.case.is-open .case__cover img{transform:scale(1)}
+.case__cover::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,17,15,.86) 0%,rgba(21,17,15,.2) 46%,rgba(21,17,15,.3) 100%)}
+.case__cover-text{position:relative;z-index:1;padding:0 var(--gutter) calc(30px + var(--safe-b));display:grid;gap:12px;justify-items:start;opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease-out) .25s,transform .9s var(--ease-out) .25s}
+.case.is-open .case__cover-text{opacity:1;transform:none}
+.case__cover-text h2{font-size:clamp(2.6rem,11.2vw,5rem);line-height:.95}
+.case__loc{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--milk-2)}
+.case__body{padding:clamp(40px,10vw,72px) var(--gutter) 0}
+.case__section{padding:clamp(40px,10vw,72px) 0;border-top:1px solid var(--line-l)}
+.case__section:first-child{border-top:0;padding-top:0}
+.case__label{margin-bottom:18px;color:var(--bronze-2)}
+.facts{display:grid;grid-template-columns:minmax(92px,32%) 1fr;font-size:.9375rem;line-height:1.55}
+.facts dt,.facts dd{padding:10px 0;border-bottom:1px solid var(--line-l)}
+.facts dt{font-size:.6875rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-2);padding-top:13px}
+.facts dd{color:var(--milk)}
+.case__narrative{display:grid;gap:18px}
+.case__narrative .lead{color:var(--porcelain)}
+.case__narrative p:not(.lead){font-size:.9375rem;line-height:1.7;color:var(--milk-2);max-width:36em}
+.case__quote{margin:18px 0 4px;padding-left:18px;border-left:1px solid var(--bronze);font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1.35rem,5.6vw,1.9rem);line-height:1.25}
+.gallery{position:relative}
+.gallery__track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--gutter) * -1);padding:0 var(--gutter) 6px}
+.gallery__track::-webkit-scrollbar{display:none}
+.gallery__item{position:relative;flex:0 0 min(78vw,420px);aspect-ratio:3/4;overflow:hidden;scroll-snap-align:center;padding:0;background:var(--espresso-2)}
+.gallery__item img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease-out)}
+.gallery__item:active img{transform:scale(.985)}
+.gallery__fig{position:absolute;left:12px;bottom:12px;padding:4px 8px;background:rgba(21,17,15,.6);font-size:.625rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--porcelain);border-radius:2px}
+.gallery__count{margin-top:14px;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--milk-2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 6px;border:1px solid var(--line-l);border-radius:999px;font-size:.8125rem;color:var(--milk);transition:transform .25s var(--ease),border-color .3s}
+.chip:active{transform:scale(.97);border-color:var(--bronze)}
+.chip img{width:32px;height:32px;border-radius:50%;object-fit:cover}
+.chip span{font-size:.625rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--milk-3);margin-left:2px}
+.walk{position:relative;aspect-ratio:9/16;max-height:78vh;max-height:78svh;width:auto;max-width:100%;margin:0 auto;overflow:hidden;background:var(--espresso-2)}
+.walk img,.walk video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.walk__badge{position:absolute;left:14px;bottom:14px;z-index:2;padding:5px 9px;background:rgba(21,17,15,.62);font-size:.625rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--porcelain);border-radius:2px}
+.record__sum{font-family:var(--serif);font-weight:400;font-size:clamp(1.25rem,5.2vw,1.7rem);line-height:1.3;color:var(--porcelain);max-width:26em}
+.record__sum strong{font-weight:600}
+.record__table{width:100%;border-collapse:collapse;margin-top:22px;font-size:.875rem;line-height:1.4}
+.record__table caption{text-align:left;padding-bottom:12px;font-size:.6875rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-2)}
+.record__table th,.record__table td{padding:9px 0;text-align:left;border-bottom:1px solid var(--line-l);vertical-align:top}
+.record__table thead th{font-size:.625rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--milk-3)}
+.record__table td:last-child,.record__table th:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:12px}
+.record__table tbody th{font-weight:600;color:var(--bronze-2);padding-right:12px;white-space:nowrap}
+.record__table td{color:var(--milk-2)}
+.tmore{color:var(--milk-3)}
+.case__source a{border-bottom:1px solid var(--line-l);word-break:break-all}
+.case__next{display:grid;position:relative;margin-top:clamp(40px,10vw,72px);min-height:78vh;min-height:78svh;align-items:end;text-decoration:none;color:var(--porcelain)}
+.case__next img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease-out)}
+.case__next:active img{transform:scale(1.04)}
+.case__next::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(21,17,15,.88) 0%,rgba(21,17,15,.1) 62%)}
+.case__next-text{position:relative;z-index:1;padding:0 var(--gutter) calc(34px + var(--safe-b));display:grid;gap:10px}
+.case__next-text .eyebrow{color:var(--bronze-2)}
+.case__next-text h3{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,10.4vw,4.4rem);line-height:1;letter-spacing:-.01em}
+
+/* ============ sheets (material detail, notice) ============ */
+.sheet{position:fixed;inset:0;z-index:110;background:var(--espresso);color:var(--porcelain);transform:translateY(100%);transition:transform .6s var(--ease-out);overflow:hidden;display:flex;flex-direction:column;will-change:transform}
+.sheet:not(.is-open){pointer-events:none}
+.sheet.is-open{transform:none}
+.sheet__img{position:relative;flex:1 1 52%;min-height:38%;overflow:hidden}
+.sheet__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kenburns 9s var(--ease) forwards}
+@keyframes kenburns{from{transform:scale(1.14) translateY(2%)}to{transform:scale(1.02) translateY(0)}}
+.sheet__img::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(21,17,15,.5) 0%,rgba(21,17,15,0) 26%,rgba(33,28,25,0) 60%,var(--espresso) 100%)}
+.sheet__body{flex:1 1 auto;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:0 calc(var(--gutter) + var(--safe-r)) calc(28px + var(--safe-b)) calc(var(--gutter) + var(--safe-l));background:var(--espresso)}
+.sheet__body .eyebrow{color:var(--bronze-2)}
+.sheet__body h3{font-size:clamp(2.6rem,11.2vw,4.2rem);line-height:.95;margin-top:10px}
+.sheet__desc{margin-top:18px;font-size:.9375rem;line-height:1.7;color:var(--milk-2);max-width:32em}
+.sheet__uses{margin-top:18px;padding-top:14px;border-top:1px solid var(--line-l);display:grid;grid-template-columns:auto 1fr;gap:12px;font-size:.875rem;line-height:1.55;color:var(--milk)}
+.sheet__uses span{font-size:.625rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze-2);padding-top:4px}
+.sheet__nav{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+.sheet__nav button{min-height:44px;display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--porcelain);padding:0 4px}
+.sheet__nav svg{width:16px;height:16px}
+.sheet__foot{margin-top:22px;font-size:.6875rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--milk-3)}
+.sheet__close{position:absolute;top:calc(var(--safe-t) + 12px);right:calc(var(--safe-r) + 12px);z-index:3;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(21,17,15,.55);color:var(--porcelain)}
+.sheet__close svg{width:18px;height:18px}
+.sheet--notice{background:var(--porcelain);color:var(--ink)}
+.sheet--notice .sheet__body{background:var(--porcelain);padding-top:calc(var(--topbar-h) + 8px)}
+.sheet--notice .sheet__close{background:var(--espresso);color:var(--porcelain)}
+.notice h2{font-size:clamp(2.2rem,9.4vw,3.6rem);line-height:1;margin:10px 0 18px}
+.notice h3{font-family:var(--serif);font-weight:400;font-size:1.5rem;line-height:1.1;margin:30px 0 10px}
+.notice p,.notice li{font-size:.9375rem;line-height:1.65;color:var(--ink-2)}
+.notice p+p{margin-top:10px}
+.notice ul{display:grid;gap:8px;padding-left:16px;list-style:disc}
+.notice a{border-bottom:1px solid var(--line)}
+.man{display:grid;gap:0;margin-top:8px;border-top:1px solid var(--line)}
+.man li{display:grid;grid-template-columns:64px 1fr;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--line);list-style:none}
+.man__kind{font-size:.625rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-ink);padding-top:3px}
+.man__name{font-weight:600;color:var(--ink)}
+.man__src,.man__lic{grid-column:2;font-size:.8125rem;line-height:1.5;color:var(--ink-3)}
+.notice__call{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+
+/* ============ fullscreen viewer ============ */
+.viewer{position:fixed;inset:0;z-index:130;background:var(--espresso-3);color:var(--porcelain);opacity:0;transition:opacity .35s var(--ease);touch-action:none}
+.viewer:not(.is-open){pointer-events:none}
+.viewer.is-open{opacity:1}
+.viewer__stage{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.viewer__stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;transform-origin:center;transition:transform .35s var(--ease);will-change:transform;user-select:none;-webkit-user-drag:none}
+.viewer.is-dragging .viewer__stage img{transition:none}
+.viewer__bar{position:absolute;top:calc(var(--safe-t) + 12px);left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 12px;z-index:2}
+.viewer__count{padding:0 12px;font-size:.75rem;font-weight:600;letter-spacing:.2em;color:var(--milk-2)}
+.viewer__hint{position:absolute;left:0;right:0;bottom:calc(var(--safe-b) + 18px);text-align:center;font-size:.625rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--milk-3);z-index:2;transition:opacity .5s}
+.viewer__bar button,.viewer__nav button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(21,17,15,.55);color:var(--porcelain)}
+.viewer__bar svg,.viewer__nav svg{width:18px;height:18px}
+.viewer__nav{position:absolute;bottom:calc(var(--safe-b) + 56px);left:0;right:0;display:flex;justify-content:space-between;padding:0 12px;z-index:2}
+
+/* ============ toast ============ */
+.toast{position:fixed;left:50%;bottom:calc(84px + var(--safe-b));transform:translate(-50%,16px);z-index:140;background:var(--porcelain);color:var(--ink);padding:12px 18px;font-size:.8125rem;line-height:1.4;border-radius:2px;opacity:0;pointer-events:none;transition:opacity .35s var(--ease),transform .35s var(--ease);max-width:min(86vw,360px);text-align:center}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+/* ============ reduced motion ============ */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-delay:0s!important;transition-duration:.001s!important;transition-delay:0s!important}
+  .reveal,.lines>span,.hero__support,.scroll-cue,.scene__caption>*{opacity:1;transform:none}
+  .mreveal{clip-path:none}
+  .mreveal img{transform:none}
+  .scroll-cue__dot{animation:none;transform:translateY(18px)}
+  .sheet__img img{animation:none;transform:none}
+  .topbar.is-hidden{transform:none}
+}
+html.low-motion .scroll-cue__dot{animation:none;transform:translateY(18px)}
+html.low-motion .journey__track{height:auto}
+html.low-motion .journey__stage{position:static;height:auto}
+html.low-motion.js .scene{position:relative;visibility:visible;height:auto;aspect-ratio:9/16;max-height:82svh;clip-path:none!important;transform:none!important;filter:none!important}
+html.low-motion .scene img{position:absolute}
+html.low-motion .journey__rail,html.low-motion .journey__hint{display:none}
+html.low-motion .mreveal{clip-path:none}
+html.low-motion .mreveal img{transform:none}
+html.low-motion .sheet__img img{animation:none;transform:none}
+
+/* ============ wider screens ============ */
+@media (min-width:900px){
+  :root{--gutter:clamp(32px,5vw,72px);--topbar-h:76px}
+  .sec-head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;column-gap:40px}
+  .sec-head .eyebrow{grid-column:1 / -1}
+  .sec-head p.intro{justify-self:end;max-width:30em}
+  .hero__h{font-size:clamp(5rem,9.4vw,9.5rem)}
+  .studio__grid{column-gap:32px}
+  .studio__fig{grid-column:1 / span 6;grid-row:1 / span 2;aspect-ratio:auto;min-height:520px}
+  .studio__text--a{grid-column:8 / span 5;grid-row:1;margin-top:22%;padding:0 0 0 32px}
+  .studio__fig--b{grid-column:7 / span 6;grid-row:2;aspect-ratio:4/5;margin:8% 0 0;width:auto}
+  .studio__quote{grid-column:2 / span 9;margin-top:clamp(40px,7vw,96px)}
+  .studio__fig--c{grid-column:1 / span 5;grid-row:5;aspect-ratio:4/5}
+  .principles{grid-column:7 / span 6;grid-row:5;margin-top:clamp(40px,7vw,96px)}
+  .principles li{grid-template-columns:56px 1fr}
+  .work__list{grid-template-columns:repeat(12,1fr);column-gap:32px;row-gap:clamp(72px,9vw,140px)}
+  .entry{grid-column:1 / span 7}
+  .entry:nth-child(even){grid-column:6 / span 7}
+  .entry:nth-child(3){grid-column:2 / span 8}
+  .entry--inset .entry__media,.entry--inset-l .entry__media,.entry--full .entry__media{width:100%;margin:0}
+  .ba{max-width:640px}
+  .tile{flex-basis:300px}
+  .acc__head{grid-template-columns:72px minmax(0,1fr) 44px;column-gap:24px}
+  .acc__content{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;column-gap:40px}
+  .acc__fig{aspect-ratio:16/9}
+  .steps{padding-left:56px}
+  .steps::before,.steps::after{left:18px}
+  .step__node{left:-43px}
+  .step{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(32px,6vw,96px);align-items:center;row-gap:0}
+  .step__fig{width:100%;max-width:520px;justify-self:end}
+  .step:nth-child(even) .step__fig{margin-left:0;grid-column:1;grid-row:1;justify-self:start}
+  .step:nth-child(even) .step__text{grid-column:2;grid-row:1;padding-left:0}
+  .contact__inner{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(32px,6vw,96px);align-items:start}
+  .contact__head{grid-column:1 / -1}
+  .contact__head h2{font-size:clamp(3.6rem,6vw,6.5rem)}
+  .contact__actions{grid-template-columns:repeat(3,auto);justify-content:start}
+  .foot__grid{grid-template-columns:repeat(3,1fr)}
+  .menu__link{font-size:clamp(3.4rem,6vw,5.6rem)}
+  .menu__list{gap:6px}
+  .case__body,.case__section{max-width:860px;margin-left:auto;margin-right:auto}
+  .case__cover-text,.case__next-text{max-width:1100px;margin-left:auto;margin-right:auto;width:100%}
+  .gallery__item{flex-basis:420px}
+  .facts{grid-template-columns:220px 1fr}
+  .sheet{flex-direction:row}
+  .sheet__img{flex-basis:50%;min-height:100%}
+  .sheet__body{flex-basis:50%;padding-top:calc(var(--topbar-h) + 24px)}
+}
+
+</style>
+<script>document.documentElement.classList.replace('no-js','js');try{var c=navigator.connection;if(matchMedia('(prefers-reduced-motion: reduce)').matches||(c&&(c.saveData||/^(slow-2g|2g)$/.test(c.effectiveType)))||(navigator.deviceMemory&&navigator.deviceMemory<=2)){document.documentElement.classList.add('low-motion')}}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#studio">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top" aria-label="PRA Group, Guwahati — back to the top">
+    <span class="brand__name">PRA Group</span>
+    <span class="brand__city">Guwahati</span>
+  </a>
+  <div class="topbar__right">
+    <button class="pill" type="button" data-notice aria-label="About this unofficial concept demonstration">Concept</button>
+    <button class="burger" type="button" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="opening" id="opening" aria-hidden="true">
+  <div class="opening__shaft"></div>
+  <div class="opening__mark"><span class="opening__base">PRA Group</span><span class="opening__lit">PRA Group</span></div>
+  <p class="opening__sub">Spaces You Can Feel</p>
+</div>
+
+<main id="main">
+
+<!-- 01 · cinematic intro -->
+<section class="hero" id="top" data-tone="dark" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <picture class="fill"><source type="image/avif" srcset="assets/hero-480.avif 480w, assets/hero-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/hero-480.webp 480w, assets/hero-768.webp 768w" sizes="100vw"><img src="assets/hero-768.webp" srcset="assets/hero-480.webp 480w, assets/hero-768.webp 768w" sizes="100vw" class="fill" alt="Conceptual visualization: a quiet living room with a walnut wall, a low sofa in cream fabric and afternoon sunlight falling across a stone floor." width="768" height="1344" fetchpriority="high" decoding="async"></picture>
+    <video data-video="hero" muted playsinline autoplay loop preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+  </div>
+  <div class="hero__title">
+    <p class="eyebrow hero__eyebrow"><span class="lines"><span>PRA Group · Guwahati</span></span></p>
+    <h1 class="display-1 hero__h" id="hero-title" data-fit>
+      <span class="lines"><span>Spaces</span></span>
+      <span class="lines"><span><em>You Can Feel.</em></span></span>
+    </h1>
+    <p class="hero__support">Thoughtfully designed. Beautifully experienced.<small><button type="button" data-notice>Unofficial concept · imagery is AI-generated</button></small></p>
+  </div>
+  <a class="scroll-cue" href="#walk" aria-label="Scroll to walk through a concept home">
+    <span class="scroll-cue__label">Scroll</span>
+    <span class="scroll-cue__line"><span class="scroll-cue__dot"></span></span>
+  </a>
+</section>
+
+<!-- signature walkthrough -->
+<section class="journey" id="walk" data-tone="dark" aria-labelledby="walk-title" style="--scenes:6">
+  <header class="journey__intro">
+    <p class="eyebrow reveal">A walk through a concept home</p>
+    <h2 class="display-2 reveal" id="walk-title"><span class="lines"><span>Six rooms,</span></span><span class="lines"><span><em>one continuous take.</em></span></span></h2>
+    <p class="reveal">Scroll to move from the front door to the smallest material detail. Each room appears through a doorway or past a wall, the way one space gives way to the next when you walk through a house.</p>
+    <p class="meta reveal">Conceptual visualization · not a built project</p>
+  </header>
+  <div class="journey__track">
+    <div class="journey__stage">
+      <figure class="scene" data-video="journey-foyer">
+        <picture><source type="image/avif" srcset="assets/journey-foyer-480.avif 480w, assets/journey-foyer-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-foyer-480.webp 480w, assets/journey-foyer-768.webp 768w" sizes="100vw"><img src="assets/journey-foyer-768.webp" srcset="assets/journey-foyer-480.webp 480w, assets/journey-foyer-768.webp 768w" sizes="100vw" alt="Conceptual visualization: an entrance foyer with a panelled teak door and sunlight falling across a polished stone floor." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">01</span>Foyer</p>
+          <h3 class="scene__name">The arrival</h3>
+          <p class="scene__line">A teak door left open, stone underfoot, and the last of the afternoon light waiting in the hall.</p>
+        </figcaption>
+      </figure>
+      <figure class="scene" data-video="journey-living">
+        <picture><source type="image/avif" srcset="assets/journey-living-480.avif 480w, assets/journey-living-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw"><img src="assets/journey-living-768.webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a living room seen through open walnut doors, with a cream sofa, a rattan chair and sheer curtains." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">02</span>Living</p>
+          <h3 class="scene__name">The gathering room</h3>
+          <p class="scene__line">Walnut doors fold away, linen softens the glare, and a travertine table holds the centre of the room.</p>
+        </figcaption>
+      </figure>
+      <figure class="scene" data-video="journey-dining">
+        <picture><source type="image/avif" srcset="assets/journey-dining-480.avif 480w, assets/journey-dining-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw"><img src="assets/journey-dining-768.webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a dining room with a long walnut table, cane-back chairs and a brass pendant light." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">03</span>Dining</p>
+          <h3 class="scene__name">The long table</h3>
+          <p class="scene__line">One slab of walnut for six, chairs of woven cane, and a single pendant hung low enough to talk beneath.</p>
+        </figcaption>
+      </figure>
+      <figure class="scene" data-video="journey-kitchen">
+        <picture><source type="image/avif" srcset="assets/journey-kitchen-480.avif 480w, assets/journey-kitchen-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-kitchen-480.webp 480w, assets/journey-kitchen-768.webp 768w" sizes="100vw"><img src="assets/journey-kitchen-768.webp" srcset="assets/journey-kitchen-480.webp 480w, assets/journey-kitchen-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a kitchen with an oak island, a white marble worktop and open timber shelves." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">04</span>Kitchen</p>
+          <h3 class="scene__name">The working heart</h3>
+          <p class="scene__line">Marble to work on, oak to warm it, and everything within reach of a hand lifted from the hob.</p>
+        </figcaption>
+      </figure>
+      <figure class="scene" data-video="journey-bedroom">
+        <picture><source type="image/avif" srcset="assets/journey-bedroom-480.avif 480w, assets/journey-bedroom-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-bedroom-480.webp 480w, assets/journey-bedroom-768.webp 768w" sizes="100vw"><img src="assets/journey-bedroom-768.webp" srcset="assets/journey-bedroom-480.webp 480w, assets/journey-bedroom-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a bedroom with a walnut headboard wall, layered linen and a window softened by curtains." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">05</span>Bedroom</p>
+          <h3 class="scene__name">The quiet room</h3>
+          <p class="scene__line">Walnut, washed linen and one window left deliberately soft. Nothing here asks for attention.</p>
+        </figcaption>
+      </figure>
+      <figure class="scene" data-video="journey-materials">
+        <picture><source type="image/avif" srcset="assets/journey-materials-480.avif 480w, assets/journey-materials-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw"><img src="assets/journey-materials-768.webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a close view of a marble worktop meeting a walnut cabinet with a thin brass edge." width="768" height="1344" loading="lazy" decoding="async"></picture>
+        <video muted playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+        <figcaption class="scene__caption">
+          <p class="scene__kicker"><span class="num">06</span>In detail</p>
+          <h3 class="scene__name">The material palette</h3>
+          <p class="scene__line">Marble, walnut and a line of brass: three materials, chosen to age well together.</p>
+        </figcaption>
+      </figure>
+      <div class="journey__rail" aria-hidden="true">
+        <span class="journey__tick"></span><span class="journey__tick"></span><span class="journey__tick"></span><span class="journey__tick"></span><span class="journey__tick"></span><span class="journey__tick"></span>
+      </div>
+      <p class="journey__hint" aria-hidden="true">Keep scrolling</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · design philosophy -->
+<section class="sec sec--paper sec--grain" id="studio" data-tone="light" aria-labelledby="studio-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">02 · Design philosophy</p>
+    <h2 class="display-2" id="studio-title"><span class="lines"><span>Quiet rooms,</span></span><span class="lines"><span><em>honest materials.</em></span></span></h2>
+    <p class="intro">A proposed voice for the studio: restrained, tactile and specific. Every principle below is written to be read aloud by the people who will actually design the rooms.</p>
+    <p><span class="tag">Draft positioning copy for this proposal</span></p>
+  </header>
+  <div class="studio__grid">
+    <div class="studio__fig mreveal"><picture><source type="image/avif" srcset="assets/philosophy-light-480.avif 480w, assets/philosophy-light-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/philosophy-light-480.webp 480w, assets/philosophy-light-768.webp 768w" sizes="100vw"><img src="assets/philosophy-light-768.webp" srcset="assets/philosophy-light-480.webp 480w, assets/philosophy-light-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a shaft of afternoon sunlight across a lime-plaster wall, with the shadow of a window frame." width="864" height="1152" loading="lazy" decoding="async"></picture></div>
+    <div class="studio__text studio__text--a reveal">
+      <p class="lead">A room is felt before it is understood.</p>
+      <p class="body-copy">The warmth of walnut underhand, the cool weight of stone underfoot, the way afternoon light finds a wall and slowly leaves it. These are the things that make an interior remembered, and they are decided long before anything is decorated.</p>
+    </div>
+    <div class="studio__fig studio__fig--b mreveal"><picture><source type="image/avif" srcset="assets/philosophy-wood-480.avif 480w, assets/philosophy-wood-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/philosophy-wood-480.webp 480w, assets/philosophy-wood-768.webp 768w" sizes="100vw"><img src="assets/philosophy-wood-768.webp" srcset="assets/philosophy-wood-480.webp 480w, assets/philosophy-wood-768.webp 768w" sizes="100vw" alt="Conceptual visualization: close view of oiled walnut timber with the grain running diagonally." width="864" height="1152" loading="lazy" decoding="async"></picture></div>
+    <p class="studio__quote reveal">A room should feel right for twenty years, not photograph well for one season.</p>
+    <div class="studio__fig studio__fig--c mreveal"><picture><source type="image/avif" srcset="assets/philosophy-stone-480.avif 480w, assets/philosophy-stone-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/philosophy-stone-480.webp 480w, assets/philosophy-stone-768.webp 768w" sizes="100vw"><img src="assets/philosophy-stone-768.webp" srcset="assets/philosophy-stone-480.webp 480w, assets/philosophy-stone-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a sandstone floor meeting a plaster wall, finished with a walnut skirting and a thin brass strip." width="864" height="1152" loading="lazy" decoding="async"></picture></div>
+    <ol class="principles reveal">
+      <li><span class="num">i</span><h3>Light comes first</h3><p>Every plan starts with the path of the sun: where it enters, what it touches at four in the afternoon, and where it should be kept out.</p></li>
+      <li><span class="num">ii</span><h3>Materials that age well</h3><p>Walnut darkens, brass dulls and stone keeps the memory of touch. Surfaces are chosen for how they will look in ten years, not on the day of handover.</p></li>
+      <li><span class="num">iii</span><h3>Proportion over ornament</h3><p>Generosity comes from the height of a ceiling, the ratio of a doorway and the depth of a window sill. Nothing needs to be added to it.</p></li>
+      <li><span class="num">iv</span><h3>Detail, built as drawn</h3><p>A shadow gap, a flush threshold and a handle at the right height are quiet signs of care. They are decided together with the people who build them.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 03 · featured interiors -->
+<section class="sec sec--dark sec--grain on-dark" id="work" data-tone="dark" aria-labelledby="work-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">03 · Featured interiors</p>
+    <h2 class="display-2" id="work-title"><span class="lines"><span>Verified, and</span></span><span class="lines"><span><em>clearly imagined.</em></span></span></h2>
+    <p class="intro">Public sources confirm one project-level record under the studio's name. It is shown exactly as found. The three interiors that follow are concept studies created for this proposal, so the studio can see how its own projects would be photographed and told.</p>
+  </header>
+  <div class="work__list">
+    <article class="entry entry--full">
+      <a class="entry__link" href="#record-pragjyotish">
+        <div class="entry__media mreveal">
+          <div class="plate" aria-hidden="true">
+            <div class="plate__paper">
+              <p class="plate__mark">PRA Group</p>
+              <p class="plate__role">Architects : Planners : Engineers</p>
+              <p class="plate__addr">Amarawati Path, Christian Basti, Guwahati-5</p>
+              <div class="plate__rule"></div>
+              <p class="plate__title">Block-wise plinth area of the buildings of Pragjyotish College campus, Bharalumukh</p>
+              <div class="plate__foot"><span>17 blocks</span><span>6,700.29 sq m</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="entry__info">
+          <span class="entry__num" aria-hidden="true">01</span>
+          <h3 class="entry__title">Pragjyotish College campus</h3>
+          <p class="entry__meta"><span>Bharalumukh, Guwahati</span><span>Public record, 2019</span></p>
+          <p class="entry__tag"><span class="tag tag--verified">Verified · public record</span></p>
+          <span class="link-arrow entry__cta">Open the record<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </article>
+    <article class="entry entry--inset">
+      <a class="entry__link" href="#study-riverlight">
+        <div class="entry__media mreveal"><picture><source type="image/avif" srcset="assets/journey-living-480.avif 480w, assets/journey-living-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw"><img src="assets/journey-living-768.webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw" alt="Concept study: living room of the Riverlight Apartment, seen through open walnut doors." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+        <div class="entry__info">
+          <span class="entry__num" aria-hidden="true">02</span>
+          <h3 class="entry__title">Riverlight Apartment</h3>
+          <p class="entry__meta"><span>Residential interior</span><span>Guwahati, imagined</span></p>
+          <p class="entry__tag"><span class="tag">Concept study · not a built project</span></p>
+          <span class="link-arrow entry__cta">View the study<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </article>
+    <article class="entry entry--inset-l">
+      <a class="entry__link" href="#study-courtyard">
+        <div class="entry__media mreveal"><picture><source type="image/avif" srcset="assets/courtyard-1-480.avif 480w, assets/courtyard-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw"><img src="assets/courtyard-1-768.webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw" alt="Concept study: living room of the Courtyard House opening onto a planted inner courtyard." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+        <div class="entry__info">
+          <span class="entry__num" aria-hidden="true">03</span>
+          <h3 class="entry__title">Courtyard House</h3>
+          <p class="entry__meta"><span>Residence</span><span>Assam, imagined</span></p>
+          <p class="entry__tag"><span class="tag">Concept study · not a built project</span></p>
+          <span class="link-arrow entry__cta">View the study<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </article>
+    <article class="entry entry--full">
+      <a class="entry__link" href="#study-tearoom">
+        <div class="entry__media mreveal"><picture><source type="image/avif" srcset="assets/tearoom-1-480.avif 480w, assets/tearoom-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw"><img src="assets/tearoom-1-768.webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw" alt="Concept study: the counter of a tea room, with walnut joinery, a marble top and brass tea canisters." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+        <div class="entry__info">
+          <span class="entry__num" aria-hidden="true">04</span>
+          <h3 class="entry__title">Pan Bazaar Tea Room</h3>
+          <p class="entry__meta"><span>Hospitality interior</span><span>Guwahati, imagined</span></p>
+          <p class="entry__tag"><span class="tag">Concept study · not a built project</span></p>
+          <span class="link-arrow entry__cta">View the study<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span>
+        </div>
+      </a>
+    </article>
+  </div>
+</section>
+
+<!-- 04 · before / after -->
+<section class="sec sec--paper2" id="compare" data-tone="light" aria-labelledby="compare-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">04 · Before and after</p>
+    <h2 class="display-2" id="compare-title"><span class="lines"><span>From a bare shell</span></span><span class="lines"><span><em>to a room you can feel.</em></span></span></h2>
+    <p class="intro">Drag the handle across the picture. No authentic before-and-after pair from the studio's projects was available publicly, so this pair is a conceptual demonstration built from a single image: the same room, before and after.</p>
+  </header>
+  <div class="ba reveal">
+    <div class="ba__frame" id="baFrame">
+      <picture><source type="image/avif" srcset="assets/room-before-480.avif 480w, assets/room-before-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/room-before-480.webp 480w, assets/room-before-768.webp 768w" sizes="100vw"><img src="assets/room-before-768.webp" srcset="assets/room-before-480.webp 480w, assets/room-before-768.webp 768w" sizes="100vw" alt="Conceptual 'before' view: the same room unfinished, with bare cement plaster, a concrete floor, loose bricks and a bucket." width="864" height="1152" loading="lazy" decoding="async"></picture>
+      <div class="ba__after"><picture><source type="image/avif" srcset="assets/room-after-480.avif 480w, assets/room-after-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/room-after-480.webp 480w, assets/room-after-768.webp 768w" sizes="100vw"><img src="assets/room-after-768.webp" srcset="assets/room-after-480.webp 480w, assets/room-after-768.webp 768w" sizes="100vw" alt="Conceptual 'after' view: the room finished with lime-plaster walls, an oak floor, a cane armchair and a brass floor lamp." width="864" height="1152" loading="lazy" decoding="async"></picture></div>
+      <span class="ba__label ba__label--before">Before</span>
+      <span class="ba__label ba__label--after">After</span>
+      <div class="ba__handle" id="baHandle" role="slider" tabindex="0" aria-label="Reveal the finished room" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="Half and half">
+        <span class="ba__knob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M4 12h16"/></svg></span>
+      </div>
+    </div>
+    <p class="ba__hint">Drag, tap or use the arrow keys · conceptual pair</p>
+  </div>
+</section>
+
+<!-- 05 · material library -->
+<section class="sec sec--dark sec--grain on-dark" id="materials" data-tone="dark" aria-labelledby="materials-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">05 · Material library</p>
+    <h2 class="display-2" id="materials-title"><span class="lines"><span>A palette</span></span><span class="lines"><span><em>you can touch.</em></span></span></h2>
+    <p class="intro">Six materials suited to warm, humid interiors, proposed as the studio's house palette for this demonstration. Swipe across the shelf and tap any sample for a closer look.</p>
+  </header>
+  <div class="rail" id="materialRail" aria-label="Material samples">
+    <button class="tile" type="button" data-material="wood"><picture><source type="image/avif" srcset="assets/material-wood-480.avif 480w, assets/material-wood-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw"><img src="assets/material-wood-768.webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">01</span><span class="tile__name">Walnut</span><span class="tile__hint">Tap to view</span></span></button>
+    <button class="tile" type="button" data-material="marble"><picture><source type="image/avif" srcset="assets/material-marble-480.avif 480w, assets/material-marble-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw"><img src="assets/material-marble-768.webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">02</span><span class="tile__name">Marble</span><span class="tile__hint">Tap to view</span></span></button>
+    <button class="tile" type="button" data-material="stone"><picture><source type="image/avif" srcset="assets/material-stone-480.avif 480w, assets/material-stone-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-stone-480.webp 480w, assets/material-stone-768.webp 768w" sizes="100vw"><img src="assets/material-stone-768.webp" srcset="assets/material-stone-480.webp 480w, assets/material-stone-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">03</span><span class="tile__name">Stone</span><span class="tile__hint">Tap to view</span></span></button>
+    <button class="tile" type="button" data-material="metal"><picture><source type="image/avif" srcset="assets/material-metal-480.avif 480w, assets/material-metal-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw"><img src="assets/material-metal-768.webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">04</span><span class="tile__name">Brass</span><span class="tile__hint">Tap to view</span></span></button>
+    <button class="tile" type="button" data-material="fabric"><picture><source type="image/avif" srcset="assets/material-fabric-480.avif 480w, assets/material-fabric-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw"><img src="assets/material-fabric-768.webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">05</span><span class="tile__name">Linen</span><span class="tile__hint">Tap to view</span></span></button>
+    <button class="tile" type="button" data-material="glass"><picture><source type="image/avif" srcset="assets/material-glass-480.avif 480w, assets/material-glass-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-glass-480.webp 480w, assets/material-glass-768.webp 768w" sizes="100vw"><img src="assets/material-glass-768.webp" srcset="assets/material-glass-480.webp 480w, assets/material-glass-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture><span class="tile__text"><span class="tile__idx">06</span><span class="tile__name">Glass</span><span class="tile__hint">Tap to view</span></span></button>
+  </div>
+  <p class="rail-note">Swipe for more · tap any material</p>
+</section>
+
+<!-- 06 · services -->
+<section class="sec sec--paper" id="services" data-tone="light" aria-labelledby="services-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">06 · Services</p>
+    <h2 class="display-2" id="services-title"><span class="lines"><span>Architecture, interiors</span></span><span class="lines"><span><em>and the disciplines between.</em></span></span></h2>
+    <p class="intro">These services appear in public directory listings under the studio's name and on its letterhead as Architects : Planners : Engineers. The descriptions are draft copy for this proposal and would be confirmed with the studio.</p>
+  </header>
+  <div class="acc reveal" id="servicesAcc">
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-1"><span class="acc__num">01</span><span class="acc__title">Architectural design</span><span class="acc__sub">Building planning and design</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-1"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/service-architecture-640.avif 640w, assets/service-architecture-1100.avif 1100w" sizes="100vw"><source type="image/webp" srcset="assets/service-architecture-640.webp 640w, assets/service-architecture-1100.webp 1100w" sizes="100vw"><img src="assets/service-architecture-1100.webp" srcset="assets/service-architecture-640.webp 640w, assets/service-architecture-1100.webp 1100w" sizes="100vw" alt="Conceptual visualization: the teak and stone facade of a two-storey house at dusk." width="1344" height="768" loading="lazy" decoding="async"></picture></div>
+        <p>From the first sketch plan to the drawings a contractor can build from: siting, room planning, natural light and the structure that holds it all together.</p>
+        <p class="meta">Listed publicly under Architects</p>
+      </div></div></div>
+    </div>
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-2"><span class="acc__num">02</span><span class="acc__title">Interior design</span><span class="acc__sub">Residential and commercial interiors</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-2"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/journey-dining-480.avif 480w, assets/journey-dining-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw"><img src="assets/journey-dining-768.webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a dining room with a walnut table, cane chairs and a brass pendant." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+        <p>Space planning, material and furniture selection, lighting, joinery drawings and supervision of the finishing work, so that a room feels considered from every angle.</p>
+        <p class="meta">Listed publicly under Interior Designers</p>
+      </div></div></div>
+    </div>
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-3"><span class="acc__num">03</span><span class="acc__title">Planning and urban design</span><span class="acc__sub">Building planning and urban space design</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-3"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/service-planning-640.avif 640w, assets/service-planning-1100.avif 1100w" sizes="100vw"><source type="image/webp" srcset="assets/service-planning-640.webp 640w, assets/service-planning-1100.webp 1100w" sizes="100vw"><img src="assets/service-planning-1100.webp" srcset="assets/service-planning-640.webp 640w, assets/service-planning-1100.webp 1100w" sizes="100vw" alt="Conceptual visualization: a white architectural model of a low-rise neighbourhood on a designer's table." width="1344" height="768" loading="lazy" decoding="async"></picture></div>
+        <p>Layouts for neighbourhoods and campuses that organise land, movement and shared open space before any single building is designed.</p>
+        <p class="meta">Named in a directory description · Planners on the letterhead</p>
+      </div></div></div>
+    </div>
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-4"><span class="acc__num">04</span><span class="acc__title">Structural engineering</span><span class="acc__sub">Engineering alongside the architecture</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-4"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/service-engineering-640.avif 640w, assets/service-engineering-1100.avif 1100w" sizes="100vw"><source type="image/webp" srcset="assets/service-engineering-640.webp 640w, assets/service-engineering-1100.webp 1100w" sizes="100vw"><img src="assets/service-engineering-1100.webp" srcset="assets/service-engineering-640.webp 640w, assets/service-engineering-1100.webp 1100w" sizes="100vw" alt="Conceptual visualization: a reinforced concrete and brick structure under construction in morning light." width="1344" height="768" loading="lazy" decoding="async"></picture></div>
+        <p>Structural design for the same building the studio architects, so that spans, openings and materials are decided together rather than corrected later.</p>
+        <p class="meta">Named in directory descriptions · Engineers on the letterhead</p>
+      </div></div></div>
+    </div>
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-5"><span class="acc__num">05</span><span class="acc__title">Construction project management</span><span class="acc__sub">Supervision from drawing to handover</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-5"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/stage-execution-480.avif 480w, assets/stage-execution-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-execution-480.webp 480w, assets/stage-execution-768.webp 768w" sizes="100vw"><img src="assets/stage-execution-768.webp" srcset="assets/stage-execution-480.webp 480w, assets/stage-execution-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a room nearing completion with new walnut wall panelling and a dust sheet on the floor." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+        <p>Regular site supervision, checks against the drawings and coordination of the trades, keeping the built work in agreement with the concept.</p>
+        <p class="meta">Named in a directory description</p>
+      </div></div></div>
+    </div>
+    <div class="acc__item">
+      <h3><button class="acc__head" type="button" aria-expanded="false" aria-controls="svc-6"><span class="acc__num">06</span><span class="acc__title">3D elevation drawing</span><span class="acc__sub">Three-dimensional views of a proposal</span><span class="acc__icon" aria-hidden="true"></span></button></h3>
+      <div class="acc__panel" id="svc-6"><div class="acc__inner"><div class="acc__content">
+        <div class="acc__fig"><picture><source type="image/avif" srcset="assets/service-visualisation-640.avif 640w, assets/service-visualisation-1100.avif 1100w" sizes="100vw"><source type="image/webp" srcset="assets/service-visualisation-640.webp 640w, assets/service-visualisation-1100.webp 1100w" sizes="100vw"><img src="assets/service-visualisation-1100.webp" srcset="assets/service-visualisation-640.webp 640w, assets/service-visualisation-1100.webp 1100w" sizes="100vw" alt="Conceptual visualization: a designer's monitor showing a three-dimensional model of a house." width="1344" height="768" loading="lazy" decoding="async"></picture></div>
+        <p>Three-dimensional views of a proposed building, used to agree the look of a facade or an interior before construction begins.</p>
+        <p class="meta">Named in a directory listing</p>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 · design journey -->
+<section class="sec sec--paper2" id="process" data-tone="light" aria-labelledby="process-title">
+  <header class="sec-head reveal">
+    <p class="eyebrow">07 · Design process</p>
+    <h2 class="display-2" id="process-title"><span class="lines"><span>Five steps,</span></span><span class="lines"><span><em>from conversation to key.</em></span></span></h2>
+    <p class="intro">A process proposed for presentation in the order the studio would like clients to understand it. The studio's own wording would replace this text on a live site.</p>
+  </header>
+  <ol class="steps" id="steps">
+    <li class="step reveal">
+      <span class="step__node" aria-hidden="true"></span>
+      <div class="step__text"><div class="step__kicker"><span class="num">01</span><span class="eyebrow">Step one</span></div><h3>Consultation</h3><p>It begins with a conversation at the site or in the studio: how you live, what the light does, what must stay and what can go.</p></div>
+      <div class="step__fig mreveal"><picture><source type="image/avif" srcset="assets/stage-consultation-480.avif 480w, assets/stage-consultation-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-consultation-480.webp 480w, assets/stage-consultation-768.webp 768w" sizes="100vw"><img src="assets/stage-consultation-768.webp" srcset="assets/stage-consultation-480.webp 480w, assets/stage-consultation-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a table set for a first design meeting with an unrolled plan, a notebook and two cups of tea." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+    </li>
+    <li class="step reveal">
+      <span class="step__node" aria-hidden="true"></span>
+      <div class="step__text"><div class="step__kicker"><span class="num">02</span><span class="eyebrow">Step two</span></div><h3>Concept</h3><p>The brief becomes a plan. Sketch plans and a simple model test the arrangement of rooms before anything is detailed.</p></div>
+      <div class="step__fig mreveal"><picture><source type="image/avif" srcset="assets/stage-concept-480.avif 480w, assets/stage-concept-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-concept-480.webp 480w, assets/stage-concept-768.webp 768w" sizes="100vw"><img src="assets/stage-concept-768.webp" srcset="assets/stage-concept-480.webp 480w, assets/stage-concept-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a hand-drawn floor plan with a pencil, a scale ruler and a small white house model." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+    </li>
+    <li class="step reveal">
+      <span class="step__node" aria-hidden="true"></span>
+      <div class="step__text"><div class="step__kicker"><span class="num">03</span><span class="eyebrow">Step three</span></div><h3>Material selection</h3><p>Samples come to the table: timber, stone, metal, fabric. Choices are made together, by touch as much as by eye.</p></div>
+      <div class="step__fig mreveal"><picture><source type="image/avif" srcset="assets/stage-materials-480.avif 480w, assets/stage-materials-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-materials-480.webp 480w, assets/stage-materials-768.webp 768w" sizes="100vw"><img src="assets/stage-materials-768.webp" srcset="assets/stage-materials-480.webp 480w, assets/stage-materials-768.webp 768w" sizes="100vw" alt="Conceptual visualization: samples of walnut, marble, sandstone and brass laid out on linen." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+    </li>
+    <li class="step reveal">
+      <span class="step__node" aria-hidden="true"></span>
+      <div class="step__text"><div class="step__kicker"><span class="num">04</span><span class="eyebrow">Step four</span></div><h3>Visualization</h3><p>Drawings and three-dimensional views show the spaces as they will be, so decisions are made with a clear picture rather than in abstraction.</p></div>
+      <div class="step__fig mreveal"><picture><source type="image/avif" srcset="assets/stage-visualization-480.avif 480w, assets/stage-visualization-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-visualization-480.webp 480w, assets/stage-visualization-768.webp 768w" sizes="100vw"><img src="assets/stage-visualization-768.webp" srcset="assets/stage-visualization-480.webp 480w, assets/stage-visualization-768.webp 768w" sizes="100vw" alt="Conceptual visualization: a monitor showing a three-dimensional view of a living room beside a stylus." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+    </li>
+    <li class="step reveal">
+      <span class="step__node" aria-hidden="true"></span>
+      <div class="step__text"><div class="step__kicker"><span class="num">05</span><span class="eyebrow">Step five</span></div><h3>Execution</h3><p>On site, the drawings meet the craftspeople. Regular visits keep the detail, the finish and the schedule true to the concept.</p></div>
+      <div class="step__fig mreveal"><picture><source type="image/avif" srcset="assets/stage-execution-480.avif 480w, assets/stage-execution-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/stage-execution-480.webp 480w, assets/stage-execution-768.webp 768w" sizes="100vw"><img src="assets/stage-execution-768.webp" srcset="assets/stage-execution-480.webp 480w, assets/stage-execution-768.webp 768w" sizes="100vw" alt="Conceptual visualization: newly fitted walnut wall panelling in a room nearing completion." width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+    </li>
+  </ol>
+</section>
+
+<!-- 08 · contact -->
+<section class="contact" id="contact" data-tone="dark" aria-labelledby="contact-title">
+  <div class="contact__bg"><picture><source type="image/avif" srcset="assets/contact-480.avif 480w, assets/contact-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/contact-480.webp 480w, assets/contact-768.webp 768w" sizes="100vw"><img src="assets/contact-768.webp" srcset="assets/contact-480.webp 480w, assets/contact-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+  <div class="contact__inner">
+    <header class="contact__head reveal">
+      <p class="eyebrow">08 · Contact</p>
+      <h2 class="display-1" id="contact-title" data-fit><span class="lines"><span>Begin with</span></span><span class="lines"><span><em>a conversation.</em></span></span></h2>
+      <p>Every project starts with a conversation about the way you want to live or work. The studio is on M. H. Nehru Road in Christian Basti, Guwahati; a first meeting can be held at the site or at the office.</p>
+    </header>
+    <address class="contact__card reveal">
+      <dl>
+        <dt>Studio</dt><dd>House No. 7, Amarawati Path<br>Christian Basti, Guwahati – 781005, Assam, India</dd>
+        <dt>Telephone</dt><dd><a href="tel:+919101054334">+91 91010 54334</a> <span aria-hidden="true">·</span> <a href="tel:+919101054334">+91 91010 54334</a></dd>
+        <dt>Hours</dt><dd>Not published in public listings. Please call ahead.</dd>
+      </dl>
+    </address>
+    <div class="contact__actions reveal">
+      <a class="btn btn--solid" href="tel:+919101054334">Call the studio</a>
+      <a class="btn" href="https://wa.me/919101054334" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Design+Consortium%2C+M.+H.+Nehru+Road%2C+Panbazar%2C+Guwahati" target="_blank" rel="noopener">Directions</a>
+    </div>
+    <form class="form reveal" id="enquiry" novalidate>
+      <h3 class="form__title">Send an enquiry</h3>
+      <p class="form__note">Fields marked * are required. Your number is used only to reply.</p>
+      <div class="field" id="f-name">
+        <label for="in-name">Your name *</label>
+        <input id="in-name" name="name" type="text" autocomplete="name" required aria-describedby="err-name">
+        <p class="field__error" id="err-name" aria-live="polite"></p>
+      </div>
+      <div class="field" id="f-phone">
+        <label for="in-phone">Phone number *</label>
+        <input id="in-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="10-digit mobile or number with STD code" aria-describedby="err-phone">
+        <p class="field__error" id="err-phone" aria-live="polite"></p>
+      </div>
+      <div class="field" id="f-interest">
+        <label for="in-interest">I am interested in *</label>
+        <div class="select"><select id="in-interest" name="interest" required aria-describedby="err-interest">
+          <option value="" selected>Select a service</option>
+          <option value="architecture">Architectural design</option>
+          <option value="interior">Interior design</option>
+          <option value="planning">Planning and urban design</option>
+          <option value="engineering">Structural engineering</option>
+          <option value="management">Construction project management</option>
+          <option value="3d">3D elevation drawing</option>
+          <option value="unsure">Not sure yet</option>
+        </select></div>
+        <p class="field__error" id="err-interest" aria-live="polite"></p>
+      </div>
+      <div class="field" id="f-message">
+        <label for="in-message">Tell us about the space <span aria-hidden="true">(optional)</span></label>
+        <textarea id="in-message" name="message" rows="3" maxlength="600" aria-describedby="err-message hint-message"></textarea>
+        <p class="field__error" id="err-message" aria-live="polite"></p>
+        <p class="form__fine" id="hint-message">Up to 600 characters.</p>
+      </div>
+      <button class="btn btn--line form__submit" type="submit">Send enquiry</button>
+      <p class="form__fine">Demonstration only. This form checks what you type but does not send or store anything.</p>
+    </form>
+    <div class="form__done" id="formDone" hidden tabindex="-1">
+      <p class="eyebrow" style="color:var(--bronze)">Enquiry checked</p>
+      <h3>Thank you, <span id="doneName">friend</span>.</h3>
+      <p>On a live website this enquiry would now reach the studio. In this demonstration nothing has been sent or stored; to speak with PRA Group, please call <a href="tel:+919101054334">+91 91010 54334</a>.</p>
+    </div>
+    <p class="contact__fine reveal">Contact details are taken from public directory listings and the studio's letterhead, and would be confirmed before a live launch. The WhatsApp button opens a chat with the publicly listed mobile number; it has not been confirmed as a WhatsApp account.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" data-tone="dark">
+  <p class="foot__brand">PRA Group</p>
+  <div class="foot__grid">
+    <p class="foot__fine">Architects · Planners · Engineers<br>11, M. H. Nehru Road, Christian Basti, Guwahati – 781001, Assam, India</p>
+    <nav class="foot__links" aria-label="Site sections">
+      <a href="#studio">Studio</a><a href="#work">Portfolio</a><a href="#services">Services</a><a href="#process">Design process</a><a href="#contact">Contact</a>
+    </nav>
+    <p class="foot__fine">Unofficial concept demonstration. This is not the company's official website and has not been commissioned or approved by PRA Group. All interior imagery is AI-generated. <button type="button" class="foot__more" data-notice>What is verified, what is imagined</button></p>
+  </div>
+</footer>
+
+<!-- menu overlay -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="menu__bg" aria-hidden="true"><picture><source type="image/avif" srcset="assets/journey-materials-480.avif 480w, assets/journey-materials-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw"><img src="assets/journey-materials-768.webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture></div>
+  <nav class="menu__list" aria-label="Main">
+    <a class="menu__link" href="#studio"><span class="menu__num">01</span>Studio</a>
+    <a class="menu__link" href="#work"><span class="menu__num">02</span>Portfolio</a>
+    <a class="menu__link" href="#services"><span class="menu__num">03</span>Services</a>
+    <a class="menu__link" href="#process"><span class="menu__num">04</span>Design <em>process</em></a>
+    <a class="menu__link" href="#contact"><span class="menu__num">05</span>Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="tel:+919101054334">+91 91010 54334</a>
+    <span>Christian Basti, Guwahati</span>
+    <p class="menu__fine">Unofficial concept demonstration</p>
+  </div>
+</div>
+
+<!-- case study: verified record -->
+<article class="case" id="record-pragjyotish" data-route="/record/pragjyotish-college" data-title="Pragjyotish College campus — public record" aria-hidden="true" hidden>
+  <div class="case__bar"><button class="case__back" type="button" data-close-case><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Back</button><span class="case__count">Record · 01</span></div>
+  <div class="case__cover case__cover--plate">
+    <div class="plate" aria-hidden="true">
+      <div class="plate__paper">
+        <p class="plate__mark">PRA Group</p>
+        <p class="plate__role">Architects : Planners : Engineers</p>
+        <p class="plate__addr">Amarawati Path, Christian Basti, Guwahati-5</p>
+        <div class="plate__rule"></div>
+        <p class="plate__title">Block-wise plinth area of the buildings of Pragjyotish College campus, Bharalumukh</p>
+        <div class="plate__foot"><span>17 blocks</span><span>6,700.29 sq m</span></div>
+      </div>
+    </div>
+    <div class="case__cover-text">
+      <p class="eyebrow">Verified · public record</p>
+      <h2 class="display-2" data-fit><span class="lines"><span>Pragjyotish</span></span><span class="lines"><span>College campus</span></span></h2>
+      <p class="case__loc">Bharalumukh, Guwahati · document of December 2019</p>
+    </div>
+  </div>
+  <div class="case__body">
+    <section class="case__section">
+      <p class="eyebrow case__label">The record</p>
+      <p class="record__sum">The statement covers <strong>17 blocks</strong> totalling <strong>6,700.29 sq m</strong> of built-up area on 26,511.50 sq m of land — 25.27% of the site, the figure the document itself gives.</p><table class="record__table"><caption>Block-wise plinth area as recorded in the document</caption><thead><tr><th scope="col">Block</th><th scope="col">First use listed</th><th scope="col">Built-up area (sq m)</th></tr></thead><tbody><tr><th scope="row">A</th><td>Principal&#x27;s Office <span class="tmore">+ 10 more</span></td><td>593.97</td></tr>
+<tr><th scope="row">B</th><td>Assamese Department <span class="tmore">+ 9 more</span></td><td>1,829.29</td></tr>
+<tr><th scope="row">C</th><td>English Department <span class="tmore">+ 2 more</span></td><td>106.83</td></tr>
+<tr><th scope="row">D-I</th><td>Zoology Department <span class="tmore">+ 1 more</span></td><td>241.39</td></tr>
+<tr><th scope="row">D-II</th><td>Physic Department (A)</td><td>199.05</td></tr>
+<tr><th scope="row">D-III</th><td>Chemistry Department (A) <span class="tmore">+ 1 more</span></td><td>533.39</td></tr>
+<tr><th scope="row">E</th><td>Gallery <span class="tmore">+ 2 more</span></td><td>303.20</td></tr>
+<tr><th scope="row">F</th><td>Bodo Department <span class="tmore">+ 7 more</span></td><td>252.21</td></tr>
+<tr><th scope="row">G</th><td>Economics Department <span class="tmore">+ 7 more</span></td><td>596.13</td></tr>
+<tr><th scope="row">H</th><td>Tourism Management Department <span class="tmore">+ 1 more</span></td><td>320.28</td></tr>
+<tr><th scope="row">I</th><td>Gymnasium Hub <span class="tmore">+ 7 more</span></td><td>144.00</td></tr>
+<tr><th scope="row">J</th><td>College Canteen</td><td>256.36</td></tr>
+<tr><th scope="row">K</th><td>Pt. Tirthanath Sarma Library <span class="tmore">+ 3 more</span></td><td>329.15</td></tr>
+<tr><th scope="row">L</th><td>Auditorium <span class="tmore">+ 1 more</span></td><td>504.73</td></tr>
+<tr><th scope="row">M</th><td>NCC Office</td><td>133.18</td></tr>
+<tr><th scope="row">N</th><td>Toilet</td><td>98.95</td></tr>
+<tr><th scope="row">O</th><td>Girl&#x27;s Hostel</td><td>258.18</td></tr></tbody></table>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">What it shows, and what it does not</p>
+      <div class="case__narrative">
+        <p class="lead">A four-page statement, prepared under the studio's letterhead, listing the built-up area of every block on a college campus in Bharalumukh, Guwahati.</p>
+        <p>The document carries the firm's name, its descriptor Architects : Planners : Engineers, its Panbazar address and a mobile number. It totals 17 blocks and 6,700.29 square metres of built-up area on a holding the document gives as 19 bigha, 4 katha, 1 lessa (26,511.50 square metres), and states that this covers 25.27 per cent of the land.</p>
+        <p>It establishes a professional association between the studio and Pragjyotish College in December 2019. It does not, on its own, establish that the studio designed the buildings it measures, so no design authorship is claimed here.</p>
+      </div>
+    </section>
+    <section class="case__section case__source">
+      <p class="eyebrow case__label">Source</p>
+      <p class="body-copy">Public PDF on the college website: <a href="https://webbackend.pragjyotishcollege.ac.in/src/uploads/COLLEGE_DOWNLOADS/Block-Wise-Plinth-Area-of-Various-Buildings-of-Pragjyotish-College-OK_HMSxZwV2Ra.pdf" target="_blank" rel="noopener">Block-wise plinth area of various buildings of Pragjyotish College campus</a>. Figures were transcribed by script and the total was re-calculated; the document's own percentage is quoted.</p>
+    </section>
+    <a class="case__next" href="#study-riverlight" data-next="study-riverlight">
+      <picture><source type="image/avif" srcset="assets/journey-living-480.avif 480w, assets/journey-living-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw"><img src="assets/journey-living-768.webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>
+      <div class="case__next-text"><p class="eyebrow">Next · Concept study</p><h3>Riverlight Apartment</h3></div>
+    </a>
+  </div>
+</article>
+
+<!-- case study: riverlight -->
+<article class="case" id="study-riverlight" data-route="/study/riverlight" data-title="Riverlight Apartment — concept study" aria-hidden="true" hidden>
+  <div class="case__bar"><button class="case__back" type="button" data-close-case><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Back</button><span class="case__count">Concept study · 02</span></div>
+  <div class="case__cover">
+    <picture><source type="image/avif" srcset="assets/journey-living-480.avif 480w, assets/journey-living-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw"><img src="assets/journey-living-768.webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw" alt="Concept study: the living room of the Riverlight Apartment, seen through open walnut doors." width="768" height="1344" loading="lazy" decoding="async"></picture>
+    <div class="case__cover-text">
+      <p class="eyebrow">Concept study · not a built project</p>
+      <h2 class="display-2" data-fit><span class="lines"><span>Riverlight</span></span><span class="lines"><span><em>Apartment</em></span></span></h2>
+      <p class="case__loc">Guwahati, Assam · imagined</p>
+    </div>
+  </div>
+  <div class="case__body">
+    <section class="case__section">
+      <p class="eyebrow case__label">The study</p>
+      <div class="case__narrative">
+        <p class="lead">A city apartment arranged around one long wall of afternoon light, designed to feel larger than its floor area.</p>
+        <p>The plan keeps the living, dining and kitchen as one continuous room, with the foyer, bedroom and bathroom gathered behind a full-height walnut wall. Every surface is chosen to change with the light: honed stone that warms at four o'clock, linen that softens the glare, brass that catches the last of it.</p>
+        <p>Nothing is ornamental. The character of the apartment comes from four materials used consistently and from details that are flush, quiet and built to last.</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Facts</p>
+      <dl class="facts">
+        <dt>Type</dt><dd>Residential interior</dd>
+        <dt>Location</dt><dd>Guwahati, Assam · an imagined setting</dd>
+        <dt>Spaces</dt><dd>Foyer, living, dining, kitchen, bedroom</dd>
+        <dt>Palette</dt><dd>Walnut, travertine, linen, brass</dd>
+        <dt>Status</dt><dd>Concept study · created for this proposal</dd>
+      </dl>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Gallery</p>
+      <div class="gallery">
+        <div class="gallery__track" data-gallery>
+          <button class="gallery__item" type="button" data-viewer="0"><picture><source type="image/avif" srcset="assets/journey-foyer-480.avif 480w, assets/journey-foyer-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-foyer-480.webp 480w, assets/journey-foyer-768.webp 768w" sizes="100vw"><img src="assets/journey-foyer-768.webp" srcset="assets/journey-foyer-480.webp 480w, assets/journey-foyer-768.webp 768w" sizes="100vw" alt="Foyer: a panelled teak door and sunlight across a stone floor." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Foyer</span></button>
+          <button class="gallery__item" type="button" data-viewer="1"><picture><source type="image/avif" srcset="assets/journey-living-480.avif 480w, assets/journey-living-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw"><img src="assets/journey-living-768.webp" srcset="assets/journey-living-480.webp 480w, assets/journey-living-768.webp 768w" sizes="100vw" alt="Living room: a cream sofa, a rattan chair and sheer curtains." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Living</span></button>
+          <button class="gallery__item" type="button" data-viewer="2"><picture><source type="image/avif" srcset="assets/journey-dining-480.avif 480w, assets/journey-dining-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw"><img src="assets/journey-dining-768.webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw" alt="Dining room: a long walnut table and cane-back chairs." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Dining</span></button>
+          <button class="gallery__item" type="button" data-viewer="3"><picture><source type="image/avif" srcset="assets/journey-kitchen-480.avif 480w, assets/journey-kitchen-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-kitchen-480.webp 480w, assets/journey-kitchen-768.webp 768w" sizes="100vw"><img src="assets/journey-kitchen-768.webp" srcset="assets/journey-kitchen-480.webp 480w, assets/journey-kitchen-768.webp 768w" sizes="100vw" alt="Kitchen: an oak island with a white marble worktop." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Kitchen</span></button>
+          <button class="gallery__item" type="button" data-viewer="4"><picture><source type="image/avif" srcset="assets/journey-bedroom-480.avif 480w, assets/journey-bedroom-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-bedroom-480.webp 480w, assets/journey-bedroom-768.webp 768w" sizes="100vw"><img src="assets/journey-bedroom-768.webp" srcset="assets/journey-bedroom-480.webp 480w, assets/journey-bedroom-768.webp 768w" sizes="100vw" alt="Bedroom: a walnut headboard wall and layered linen." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Bedroom</span></button>
+          <button class="gallery__item" type="button" data-viewer="5"><picture><source type="image/avif" srcset="assets/journey-materials-480.avif 480w, assets/journey-materials-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw"><img src="assets/journey-materials-768.webp" srcset="assets/journey-materials-480.webp 480w, assets/journey-materials-768.webp 768w" sizes="100vw" alt="Detail: a marble worktop meeting a walnut cabinet with a brass edge." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">In detail</span></button>
+        </div>
+        <p class="gallery__count">Swipe across · tap a picture to view full screen</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Walkthrough</p>
+      <div class="walk"><picture><source type="image/avif" srcset="assets/journey-dining-480.avif 480w, assets/journey-dining-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw"><img src="assets/journey-dining-768.webp" srcset="assets/journey-dining-480.webp 480w, assets/journey-dining-768.webp 768w" sizes="100vw" alt="Conceptual walkthrough of the apartment's dining room." width="768" height="1344" loading="lazy" decoding="async"></picture><video data-video="journey-dining" muted playsinline preload="none" aria-label="Conceptual walkthrough video: a slow camera move through the dining room." disablepictureinpicture></video><span class="walk__badge">Conceptual walkthrough · AI-generated</span></div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Materials</p>
+      <div class="chips">
+        <button class="chip" type="button" data-material="wood"><picture><source type="image/avif" srcset="assets/material-wood-480.avif 480w, assets/material-wood-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw"><img src="assets/material-wood-768.webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Walnut<span>View</span></button>
+        <button class="chip" type="button" data-material="marble"><picture><source type="image/avif" srcset="assets/material-marble-480.avif 480w, assets/material-marble-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw"><img src="assets/material-marble-768.webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Marble<span>View</span></button>
+        <button class="chip" type="button" data-material="fabric"><picture><source type="image/avif" srcset="assets/material-fabric-480.avif 480w, assets/material-fabric-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw"><img src="assets/material-fabric-768.webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Linen<span>View</span></button>
+        <button class="chip" type="button" data-material="metal"><picture><source type="image/avif" srcset="assets/material-metal-480.avif 480w, assets/material-metal-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw"><img src="assets/material-metal-768.webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Brass<span>View</span></button>
+      </div>
+    </section>
+    <a class="case__next" href="#study-courtyard" data-next="study-courtyard">
+      <picture><source type="image/avif" srcset="assets/courtyard-1-480.avif 480w, assets/courtyard-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw"><img src="assets/courtyard-1-768.webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>
+      <div class="case__next-text"><p class="eyebrow">Next · Concept study</p><h3>Courtyard House</h3></div>
+    </a>
+  </div>
+</article>
+
+<!-- case study: courtyard -->
+<article class="case" id="study-courtyard" data-route="/study/courtyard" data-title="Courtyard House — concept study" aria-hidden="true" hidden>
+  <div class="case__bar"><button class="case__back" type="button" data-close-case><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Back</button><span class="case__count">Concept study · 03</span></div>
+  <div class="case__cover">
+    <picture><source type="image/avif" srcset="assets/courtyard-1-480.avif 480w, assets/courtyard-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw"><img src="assets/courtyard-1-768.webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw" alt="Concept study: living room of the Courtyard House opening onto a planted inner courtyard." width="768" height="1344" loading="lazy" decoding="async"></picture>
+    <div class="case__cover-text">
+      <p class="eyebrow">Concept study · not a built project</p>
+      <h2 class="display-2" data-fit><span class="lines"><span>Courtyard</span></span><span class="lines"><span><em>House</em></span></span></h2>
+      <p class="case__loc">Assam · imagined</p>
+    </div>
+  </div>
+  <div class="case__body">
+    <section class="case__section">
+      <p class="eyebrow case__label">The study</p>
+      <div class="case__narrative">
+        <p class="lead">A house that turns inward: rooms arranged around a shaded courtyard, so that the landscape is part of every day.</p>
+        <p>Teak-framed glass doors fold back until the living room and the courtyard become one room. A deep veranda gives shade from the western sun, and a stone staircase rises along a plaster wall lit by a narrow slot window.</p>
+        <p>The palette stays the same throughout: pale stone, teak, cane and lime plaster, materials that stay cool underfoot and look better each monsoon.</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Facts</p>
+      <dl class="facts">
+        <dt>Type</dt><dd>Private residence</dd>
+        <dt>Location</dt><dd>Assam · an imagined setting</dd>
+        <dt>Idea</dt><dd>Rooms around a shaded inner courtyard</dd>
+        <dt>Palette</dt><dd>Pale stone, teak, cane, lime plaster</dd>
+        <dt>Status</dt><dd>Concept study · created for this proposal</dd>
+      </dl>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Gallery</p>
+      <div class="gallery">
+        <div class="gallery__track" data-gallery>
+          <button class="gallery__item" type="button" data-viewer="0"><picture><source type="image/avif" srcset="assets/courtyard-1-480.avif 480w, assets/courtyard-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw"><img src="assets/courtyard-1-768.webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw" alt="Living room opening onto the courtyard through teak-framed glass doors." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Living</span></button>
+          <button class="gallery__item" type="button" data-viewer="1"><picture><source type="image/avif" srcset="assets/courtyard-2-480.avif 480w, assets/courtyard-2-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-2-480.webp 480w, assets/courtyard-2-768.webp 768w" sizes="100vw"><img src="assets/courtyard-2-768.webp" srcset="assets/courtyard-2-480.webp 480w, assets/courtyard-2-768.webp 768w" sizes="100vw" alt="A deep shaded veranda with teak columns and cane chairs." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Veranda</span></button>
+          <button class="gallery__item" type="button" data-viewer="2"><picture><source type="image/avif" srcset="assets/courtyard-3-480.avif 480w, assets/courtyard-3-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-3-480.webp 480w, assets/courtyard-3-768.webp 768w" sizes="100vw"><img src="assets/courtyard-3-768.webp" srcset="assets/courtyard-3-480.webp 480w, assets/courtyard-3-768.webp 768w" sizes="100vw" alt="A bathroom with a stone bathtub and a wall of green-veined marble." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Bath</span></button>
+          <button class="gallery__item" type="button" data-viewer="3"><picture><source type="image/avif" srcset="assets/courtyard-4-480.avif 480w, assets/courtyard-4-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-4-480.webp 480w, assets/courtyard-4-768.webp 768w" sizes="100vw"><img src="assets/courtyard-4-768.webp" srcset="assets/courtyard-4-480.webp 480w, assets/courtyard-4-768.webp 768w" sizes="100vw" alt="A pale stone staircase rising along a plaster wall." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Stair</span></button>
+        </div>
+        <p class="gallery__count">Swipe across · tap a picture to view full screen</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Walkthrough</p>
+      <div class="walk"><picture><source type="image/avif" srcset="assets/courtyard-1-480.avif 480w, assets/courtyard-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw"><img src="assets/courtyard-1-768.webp" srcset="assets/courtyard-1-480.webp 480w, assets/courtyard-1-768.webp 768w" sizes="100vw" alt="Conceptual walkthrough of the courtyard living room." width="768" height="1344" loading="lazy" decoding="async"></picture><video data-video="courtyard-1" muted playsinline preload="none" aria-label="Conceptual walkthrough video: a slow camera move toward the courtyard." disablepictureinpicture></video><span class="walk__badge">Conceptual walkthrough · AI-generated</span></div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Materials</p>
+      <div class="chips">
+        <button class="chip" type="button" data-material="wood"><picture><source type="image/avif" srcset="assets/material-wood-480.avif 480w, assets/material-wood-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw"><img src="assets/material-wood-768.webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Teak and walnut<span>View</span></button>
+        <button class="chip" type="button" data-material="stone"><picture><source type="image/avif" srcset="assets/material-stone-480.avif 480w, assets/material-stone-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-stone-480.webp 480w, assets/material-stone-768.webp 768w" sizes="100vw"><img src="assets/material-stone-768.webp" srcset="assets/material-stone-480.webp 480w, assets/material-stone-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Stone<span>View</span></button>
+        <button class="chip" type="button" data-material="marble"><picture><source type="image/avif" srcset="assets/material-marble-480.avif 480w, assets/material-marble-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw"><img src="assets/material-marble-768.webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Marble<span>View</span></button>
+      </div>
+    </section>
+    <a class="case__next" href="#study-tearoom" data-next="study-tearoom">
+      <picture><source type="image/avif" srcset="assets/tearoom-1-480.avif 480w, assets/tearoom-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw"><img src="assets/tearoom-1-768.webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>
+      <div class="case__next-text"><p class="eyebrow">Next · Concept study</p><h3>Pan Bazaar Tea Room</h3></div>
+    </a>
+  </div>
+</article>
+
+<!-- case study: tea room -->
+<article class="case" id="study-tearoom" data-route="/study/tearoom" data-title="Pan Bazaar Tea Room — concept study" aria-hidden="true" hidden>
+  <div class="case__bar"><button class="case__back" type="button" data-close-case><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Back</button><span class="case__count">Concept study · 04</span></div>
+  <div class="case__cover">
+    <picture><source type="image/avif" srcset="assets/tearoom-1-480.avif 480w, assets/tearoom-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw"><img src="assets/tearoom-1-768.webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw" alt="Concept study: the counter of the tea room, with walnut joinery, a marble top and brass tea canisters." width="768" height="1344" loading="lazy" decoding="async"></picture>
+    <div class="case__cover-text">
+      <p class="eyebrow">Concept study · not a built project</p>
+      <h2 class="display-2" data-fit><span class="lines"><span>Pan Bazaar</span></span><span class="lines"><span><em>Tea Room</em></span></span></h2>
+      <p class="case__loc">Guwahati, Assam · imagined</p>
+    </div>
+  </div>
+  <div class="case__body">
+    <section class="case__section">
+      <p class="eyebrow case__label">The study</p>
+      <div class="case__narrative">
+        <p class="lead">A small tea room a few streets from the studio: one long counter, a quiet corner for two, and a window that frames the afternoon.</p>
+        <p>Assam tea is poured slowly and drunk slowly, so the room is designed for staying. Dark walnut joinery, a pale marble counter and brass canisters line the service side; cane chairs and a linen-curtained window make a seating nook of the other.</p>
+        <p>The entrance keeps the restored teak-framed windows of an older building, lit warmly at dusk.</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Facts</p>
+      <dl class="facts">
+        <dt>Type</dt><dd>Hospitality interior · tea room</dd>
+        <dt>Location</dt><dd>Guwahati, Assam · an imagined setting</dd>
+        <dt>Spaces</dt><dd>Counter, seating nook, entrance</dd>
+        <dt>Palette</dt><dd>Walnut, marble, brass, cane, linen</dd>
+        <dt>Status</dt><dd>Concept study · created for this proposal</dd>
+      </dl>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Gallery</p>
+      <div class="gallery">
+        <div class="gallery__track" data-gallery>
+          <button class="gallery__item" type="button" data-viewer="0"><picture><source type="image/avif" srcset="assets/tearoom-1-480.avif 480w, assets/tearoom-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw"><img src="assets/tearoom-1-768.webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw" alt="Counter with walnut joinery, a marble top and brass tea canisters." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Counter</span></button>
+          <button class="gallery__item" type="button" data-viewer="1"><picture><source type="image/avif" srcset="assets/tearoom-2-480.avif 480w, assets/tearoom-2-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-2-480.webp 480w, assets/tearoom-2-768.webp 768w" sizes="100vw"><img src="assets/tearoom-2-768.webp" srcset="assets/tearoom-2-480.webp 480w, assets/tearoom-2-768.webp 768w" sizes="100vw" alt="A seating nook with cane chairs and a tall window in linen curtains." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Nook</span></button>
+          <button class="gallery__item" type="button" data-viewer="2"><picture><source type="image/avif" srcset="assets/tearoom-3-480.avif 480w, assets/tearoom-3-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-3-480.webp 480w, assets/tearoom-3-768.webp 768w" sizes="100vw"><img src="assets/tearoom-3-768.webp" srcset="assets/tearoom-3-480.webp 480w, assets/tearoom-3-768.webp 768w" sizes="100vw" alt="A ceramic cup of amber Assam tea on a walnut table." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Tea</span></button>
+          <button class="gallery__item" type="button" data-viewer="3"><picture><source type="image/avif" srcset="assets/tearoom-4-480.avif 480w, assets/tearoom-4-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-4-480.webp 480w, assets/tearoom-4-768.webp 768w" sizes="100vw"><img src="assets/tearoom-4-768.webp" srcset="assets/tearoom-4-480.webp 480w, assets/tearoom-4-768.webp 768w" sizes="100vw" alt="The tea room entrance with teak-framed windows glowing at dusk." width="768" height="1344" loading="lazy" decoding="async"></picture><span class="gallery__fig">Entrance</span></button>
+        </div>
+        <p class="gallery__count">Swipe across · tap a picture to view full screen</p>
+      </div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Walkthrough</p>
+      <div class="walk"><picture><source type="image/avif" srcset="assets/tearoom-1-480.avif 480w, assets/tearoom-1-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw"><img src="assets/tearoom-1-768.webp" srcset="assets/tearoom-1-480.webp 480w, assets/tearoom-1-768.webp 768w" sizes="100vw" alt="Conceptual walkthrough of the tea room counter." width="768" height="1344" loading="lazy" decoding="async"></picture><video data-video="tearoom-1" muted playsinline preload="none" aria-label="Conceptual walkthrough video: a slow camera move along the tea counter." disablepictureinpicture></video><span class="walk__badge">Conceptual walkthrough · AI-generated</span></div>
+    </section>
+    <section class="case__section">
+      <p class="eyebrow case__label">Materials</p>
+      <div class="chips">
+        <button class="chip" type="button" data-material="wood"><picture><source type="image/avif" srcset="assets/material-wood-480.avif 480w, assets/material-wood-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw"><img src="assets/material-wood-768.webp" srcset="assets/material-wood-480.webp 480w, assets/material-wood-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Walnut<span>View</span></button>
+        <button class="chip" type="button" data-material="metal"><picture><source type="image/avif" srcset="assets/material-metal-480.avif 480w, assets/material-metal-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw"><img src="assets/material-metal-768.webp" srcset="assets/material-metal-480.webp 480w, assets/material-metal-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Brass<span>View</span></button>
+        <button class="chip" type="button" data-material="fabric"><picture><source type="image/avif" srcset="assets/material-fabric-480.avif 480w, assets/material-fabric-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw"><img src="assets/material-fabric-768.webp" srcset="assets/material-fabric-480.webp 480w, assets/material-fabric-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Muga silk and linen<span>View</span></button>
+        <button class="chip" type="button" data-material="marble"><picture><source type="image/avif" srcset="assets/material-marble-480.avif 480w, assets/material-marble-768.avif 768w" sizes="100vw"><source type="image/webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw"><img src="assets/material-marble-768.webp" srcset="assets/material-marble-480.webp 480w, assets/material-marble-768.webp 768w" sizes="100vw" alt="" width="768" height="1344" loading="lazy" decoding="async"></picture>Marble<span>View</span></button>
+      </div>
+    </section>
+    <a class="case__next" href="#record-pragjyotish" data-next="record-pragjyotish">
+      <div class="plate" aria-hidden="true">
+        <div class="plate__paper">
+          <p class="plate__mark">PRA Group</p>
+          <p class="plate__role">Architects : Planners : Engineers</p>
+          <p class="plate__addr">Amarawati Path, Christian Basti, Guwahati-5</p>
+          <div class="plate__rule"></div>
+          <p class="plate__title">Block-wise plinth area of the buildings of Pragjyotish College campus, Bharalumukh</p>
+          <div class="plate__foot"><span>17 blocks</span><span>6,700.29 sq m</span></div>
+        </div>
+      </div>
+      <div class="case__next-text"><p class="eyebrow">Next · Verified record</p><h3>Pragjyotish College campus</h3></div>
+    </a>
+  </div>
+</article>
+
+<!-- material sheet -->
+<div class="sheet" id="materialSheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" aria-hidden="true" hidden>
+  <button class="sheet__close" type="button" data-close-sheet aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="sheet__img"><img id="sheetImg" alt="" width="768" height="1344" decoding="async"></div>
+  <div class="sheet__body">
+    <p class="eyebrow" id="sheetKicker">Material 01 of 06</p>
+    <h3 class="display-2" id="sheetName">Walnut</h3>
+    <p class="sheet__desc" id="sheetDesc"></p>
+    <p class="sheet__uses" id="sheetUses"><span>Used for</span><span id="sheetUsesList"></span></p>
+    <div class="sheet__nav">
+      <button type="button" data-sheet-dir="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>Previous</button>
+      <button type="button" data-sheet-dir="1">Next<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+    </div>
+    <p class="sheet__foot">Conceptual sample · AI-generated image</p>
+  </div>
+</div>
+
+<!-- notice and asset manifest -->
+<div class="sheet sheet--notice" id="noticeSheet" role="dialog" aria-modal="true" aria-labelledby="noticeTitle" aria-hidden="true" hidden>
+  <button class="sheet__close" type="button" data-close-sheet aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="sheet__body notice">
+    <p class="eyebrow">About this demonstration</p>
+    <h2 id="noticeTitle">What is verified, and what is imagined.</h2>
+    <p>This is a private, unpaid concept proposal prepared to show PRA Group how its work could be presented online. It is not the company's official website, it was not commissioned by the company, and nothing on it has been approved by the company.</p>
+    <h3>Verified from public sources</h3>
+    <ul>
+      <li>Name and address: PRA Group, 11, M. H. Nehru Road, Panbazar, Guwahati G.P.O., Guwahati – 781001, Assam. The 2019 college document prints the road as “Amarawati Path, Christian Basti, Guwahati-5”.</li>
+      <li>Descriptor “Architects : Planners : Engineers”, from the studio's own letterhead on that document.</li>
+      <li>Telephone +91 91010 54334 (office), from directory listings. Mobile +91 91010 54334, printed on the 2019 document.</li>
+      <li>Listings under the categories Architects and Interior Designers; directory descriptions naming architectural design, structural engineering, building planning, urban space design and construction project management; one listing naming 3D elevation drawing.</li>
+      <li>One project-level record: a block-wise plinth-area statement for Pragjyotish College campus, Bharalumukh, prepared under the studio's letterhead (file dated 21 December 2019).</li>
+    </ul>
+    <h3>Created for this proposal</h3>
+    <ul>
+      <li>Every interior image and video. All are AI-generated conceptual visualizations, not photographs of PRA Group projects.</li>
+      <li>The wordmark. It is a typographic placeholder; the studio's original logo could not be found in public sources.</li>
+      <li>The colour palette. No authentic brand colours could be verified, so a proposed palette of espresso, porcelain, walnut and bronze is used.</li>
+      <li>All descriptive copy, the studio principles, the five-step process and the three concept studies. They are draft text written in the studio's proposed voice.</li>
+      <li>The before-and-after pair, derived from a single generated image.</li>
+    </ul>
+    <h3>Not used on purpose</h3>
+    <p>Several unrelated firms share the name PRA Group, in Delhi, Bengaluru, Coimbatore, Pune and elsewhere. Their logos, projects, photographs and social-media pages were identified and excluded. Awards, testimonials, client names, ratings and project counts were not found for the Guwahati studio in the sources checked and are therefore not shown.</p>
+    <h3>To confirm before a live site</h3>
+    <ul>
+      <li>The logo and brand colours, and the studio's preferred name form.</li>
+      <li>The current list of services, the process steps and the areas served.</li>
+      <li>Opening hours, and whether the mobile number accepts WhatsApp.</li>
+      <li>Project photography, client permissions and the wording of each project's scope.</li>
+    </ul>
+    <h3>Sources consulted</h3>
+    <ul>
+      <li><a href="https://webbackend.pragjyotishcollege.ac.in/src/uploads/COLLEGE_DOWNLOADS/Block-Wise-Plinth-Area-of-Various-Buildings-of-Pragjyotish-College-OK_HMSxZwV2Ra.pdf" target="_blank" rel="noopener">Pragjyotish College: block-wise plinth area (PDF)</a> · opened; figures transcribed by script.</li>
+      <li><a href="https://www.guwahati100.com/business/Design-Consortium/39863" target="_blank" rel="noopener">Guwahati100 listing</a> · opened.</li>
+      <li><a href="https://search4me.in/guwahati/design-consortium-e08ad0" target="_blank" rel="noopener">Search4Me listing</a> · opened.</li>
+      <li><a href="https://www.justdial.com/Guwahati/Design-Consortium-Guwahati-Gpo/9999PX361-X361-140704145612-X8W8_BZDET" target="_blank" rel="noopener">Justdial listing</a> · search-result summary only; the page blocks automated access.</li>
+      <li><a href="https://www.sulekha.com/design-consortium-guwahati-g-p-o-guwahati-contact-address" target="_blank" rel="noopener">Sulekha listing</a> · search-result summary only.</li>
+      <li><a href="https://guwahati.idbf.in/3006603/design-consortium" target="_blank" rel="noopener">idbf.in listing</a> · search-result summary only.</li>
+    </ul>
+    <p>Sources were checked in December 2026. Directory content can change; details should be confirmed with the studio before any public use.</p>
+    <h3>Asset sources and licences</h3>
+    <ul class="man">
+      <li><span class="man__kind">Video</span><span class="man__name">courtyard-1.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">hero.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">journey-bedroom.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">journey-dining.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">journey-foyer.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">journey-kitchen.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Video</span><span class="man__name">journey-living.mp4 / .webm</span><span class="man__src">AI-generated with Z.AI CogVideoX from the concept image of the same name, which also serves as the still shown before the clip plays.</span><span class="man__lic">Created for this proposal · conceptual visualization</span></li>
+<li><span class="man__kind">Type</span><span class="man__name">Cormorant Garamond, Manrope</span><span class="man__src">Google Fonts via Fontsource (variable, Latin subset).</span><span class="man__lic">SIL Open Font License 1.1</span></li>
+<li><span class="man__kind">Document</span><span class="man__name">Pragjyotish College plinth-area statement</span><span class="man__src">Public PDF on the college website, issued under the firm's letterhead in December 2019; figures transcribed by script.</span><span class="man__lic">Third-party public record · quoted, not reproduced</span></li>
+<li><span class="man__kind">Facts</span><span class="man__name">Address, telephone numbers, categories</span><span class="man__src">Justdial, Sulekha, Search4Me, idbf.in and Guwahati100 listings, cross-checked with the college document.</span><span class="man__lic">Public directory data · to be confirmed by the studio</span></li>
+    </ul>
+    <h3>Privacy</h3>
+    <p>This demonstration sets no cookies, loads no third-party scripts, sends no analytics and asks search engines not to index it. The enquiry form checks entries in the browser only; it does not transmit or store anything.</p>
+    <div class="notice__call">
+      <a class="btn btn--line" href="tel:+919101054334">Call +91 91010 54334</a>
+      <a class="btn btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=Design+Consortium%2C+M.+H.+Nehru+Road%2C+Panbazar%2C+Guwahati" target="_blank" rel="noopener">Open in Maps</a>
+    </div>
+  </div>
+</div>
+
+<!-- fullscreen viewer -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true" hidden>
+  <div class="viewer__stage" id="viewerStage"><img id="viewerImg" alt="" decoding="async"></div>
+  <div class="viewer__bar"><button type="button" id="viewerClose" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span class="viewer__count" id="viewerCount">1 / 1</span></div>
+  <p class="viewer__hint" id="viewerHint">Swipe · double-tap to zoom</p>
+  <div class="viewer__nav"><button type="button" id="viewerPrev" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="viewerNext" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* PRA Group — concept proposal site · behaviour
+   Everything runs in the browser: no libraries, no network calls, no storage of visitor data. */
+(function () {
+  'use strict';
+
+  var VIDEO_SRC = {"courtyard-1": {"mp4": "assets/courtyard-1.mp4", "webm": "assets/courtyard-1.webm"}, "hero": {"mp4": "assets/hero.mp4", "webm": "assets/hero.webm"}, "journey-bedroom": {"mp4": "assets/journey-bedroom.mp4", "webm": "assets/journey-bedroom.webm"}, "journey-dining": {"mp4": "assets/journey-dining.mp4", "webm": "assets/journey-dining.webm"}, "journey-foyer": {"mp4": "assets/journey-foyer.mp4", "webm": "assets/journey-foyer.webm"}, "journey-kitchen": {"mp4": "assets/journey-kitchen.mp4", "webm": "assets/journey-kitchen.webm"}, "journey-living": {"mp4": "assets/journey-living.mp4", "webm": "assets/journey-living.webm"}};
+  var BUILD = "folder";
+
+  var doc = document, root = doc.documentElement, win = window;
+  var $ = function (sel, ctx) { return (ctx || doc).querySelector(sel); };
+  var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || doc).querySelectorAll(sel)); };
+  var clamp = function (v, a, b) { return Math.min(b, Math.max(a, v)); };
+  var easeInOut = function (t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+  var reducedQuery = win.matchMedia ? win.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  function lowMotion() { return root.classList.contains('low-motion'); }
+  function calm() { return lowMotion() || reducedQuery.matches; }
+  function storageGet(key) { try { return win.sessionStorage.getItem(key); } catch (e) { return null; } }
+  function storageSet(key, value) { try { win.sessionStorage.setItem(key, value); } catch (e) { /* private mode */ } }
+
+  /* ---------- scroll lock and overlays ---------- */
+  var lockCount = 0;
+  function lockScroll(on) {
+    lockCount = Math.max(0, lockCount + (on ? 1 : -1));
+    root.classList.toggle('is-locked', lockCount > 0);
+  }
+  var overlayStack = [];
+  function showOverlay(el, ms) {
+    el.hidden = false;
+    void el.offsetWidth; // flush so the transition runs from the closed state
+    el.classList.add('is-open');
+    el.setAttribute('aria-hidden', 'false');
+    lockScroll(true);
+    if (overlayStack.indexOf(el) < 0) overlayStack.push(el);
+    return ms;
+  }
+  function hideOverlay(el, instant) {
+    if (!el || el.hidden) return;
+    el.classList.remove('is-open');
+    el.setAttribute('aria-hidden', 'true');
+    lockScroll(false);
+    var stackIndex = overlayStack.indexOf(el);
+    if (stackIndex >= 0) overlayStack.splice(stackIndex, 1);
+    if (instant || calm()) { el.hidden = true; return; }
+    var done = function (e) {
+      if (e && e.target !== el) return; // ignore bubbling transitions from children
+      if (el.classList.contains('is-open')) return; // reopened before the closing transition finished
+      el.hidden = true;
+      el.removeEventListener('transitionend', done);
+      win.clearTimeout(timer);
+    };
+    var timer = win.setTimeout(done, 750);
+    el.addEventListener('transitionend', done);
+  }
+  function trapFocus(el, e) {
+    if (e.key !== 'Tab') return;
+    var items = $$('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])', el)
+      .filter(function (n) { return n.getClientRects().length > 0; });
+    if (!items.length) return;
+    var first = items[0], last = items[items.length - 1];
+    if (e.shiftKey && doc.activeElement === first) { last.focus(); e.preventDefault(); }
+    else if (!e.shiftKey && doc.activeElement === last) { first.focus(); e.preventDefault(); }
+  }
+
+  /* ---------- toast ---------- */
+  var toastEl = $('#toast'), toastTimer = 0;
+  function toast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('is-on');
+    win.clearTimeout(toastTimer);
+    toastTimer = win.setTimeout(function () { toastEl.classList.remove('is-on'); }, 2600);
+  }
+
+  /* ---------- opening sequence: a shaft of light reveals the wordmark, then the room ---------- */
+  var hero = $('.hero'), opening = $('#opening');
+  function heroReady() { if (hero) hero.classList.add('is-ready'); }
+  function runOpening() {
+    if (!opening) { heroReady(); return; }
+    if (calm() || storageGet('dc-intro-seen')) { opening.remove(); heroReady(); return; }
+    storageSet('dc-intro-seen', '1');
+    opening.setAttribute('aria-hidden', 'false');
+    win.requestAnimationFrame(function () { opening.classList.add('run'); });
+    var finished = false;
+    var finish = function () {
+      if (finished) return;
+      finished = true;
+      opening.classList.add('done');
+      heroReady();
+      win.setTimeout(function () { if (opening.parentNode) opening.parentNode.removeChild(opening); }, 950);
+    };
+    win.setTimeout(finish, 2050);
+    opening.addEventListener('click', finish); // a tap skips ahead
+  }
+
+  /* ---------- video ---------- */
+  var blobCache = {};
+  var MIME = { mp4: 'video/mp4', webm: 'video/webm' };
+  function decode(name, kind) {
+    var key = name + ':' + kind;
+    if (blobCache[key]) return Promise.resolve(blobCache[key]);
+    var uri = VIDEO_SRC[name][kind];
+    var toBlobURL = function (blob) { blobCache[key] = win.URL.createObjectURL(blob); return blobCache[key]; };
+    var fallback = function () {
+      var bin = win.atob(uri.split(',')[1]), bytes = new Uint8Array(bin.length), i;
+      for (i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return toBlobURL(new win.Blob([bytes], { type: MIME[kind] }));
+    };
+    if (!win.fetch) return Promise.resolve().then(fallback);
+    return win.fetch(uri).then(function (r) { return r.blob(); }).then(toBlobURL, fallback);
+  }
+  function attachSources(el, list) {
+    list.forEach(function (pair) {
+      var source = doc.createElement('source');
+      source.src = pair[0];
+      source.type = pair[1];
+      el.appendChild(source);
+    });
+    el.load();
+  }
+  function loadVideo(el) {
+    if (el.dataset.loaded) return;
+    el.dataset.loaded = '1';
+    var name = el.getAttribute('data-video'), src = VIDEO_SRC[name];
+    if (!src) return;
+    if (BUILD === 'inline') {
+      decode(name, 'mp4').then(function (url) { attachSources(el, [[url, MIME.mp4]]); });
+    } else {
+      var list = [];
+      if (src.webm) list.push([src.webm, MIME.webm]);
+      list.push([src.mp4, MIME.mp4]);
+      attachSources(el, list);
+    }
+  }
+  function removeTap(el) {
+    var button = $('.tapplay', el.parentNode);
+    if (button) button.parentNode.removeChild(button);
+  }
+  function offerTap(el) {
+    var parent = el.parentNode;
+    if (!parent || $('.tapplay', parent)) return;
+    var button = doc.createElement('button');
+    button.type = 'button';
+    button.className = 'tapplay';
+    button.textContent = 'Play motion';
+    button.addEventListener('click', function () { el.dataset.user = '1'; requestPlay(el); });
+    parent.appendChild(button);
+  }
+  function start(el) {
+    var attempt = el.play();
+    if (attempt && attempt.then) {
+      attempt.then(function () { removeTap(el); }, function (error) {
+        // autoplay refused (for example Low Power Mode on iPhone): the still stays, with a tap to start
+        if (error && error.name === 'NotAllowedError') offerTap(el);
+      });
+    }
+  }
+  function requestPlay(el) {
+    if (!el || lowMotion()) return;
+    el.dataset.want = '1';
+    loadVideo(el);
+    if (el.currentSrc || el.getAttribute('src')) start(el);
+  }
+  function pauseVideo(el) { el.dataset.want = ''; if (!el.paused) el.pause(); }
+  var videos = $$('video[data-video]');
+  videos.forEach(function (el) {
+    el.addEventListener('playing', function () { el.classList.add('is-playing'); });
+    el.addEventListener('canplay', function () { if (el.dataset.want === '1' && el.paused && !el.ended) start(el); });
+    el.addEventListener('ended', function () { el.dataset.want = ''; });
+  });
+  function pauseAllVideos() { videos.forEach(pauseVideo); }
+  doc.addEventListener('visibilitychange', function () { if (doc.hidden) pauseAllVideos(); });
+
+  // looping hero film and one-shot walkthrough clips that live in ordinary flow
+  var flowVideos = videos.filter(function (el) { return !el.closest('.scene'); });
+  if ('IntersectionObserver' in win && flowVideos.length) {
+    var flowObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var el = entry.target;
+        if (entry.intersectionRatio >= 0.45) {
+          if (el.loop || el.dataset.played !== '1') requestPlay(el);
+          if (!el.loop) el.dataset.played = '1';
+        } else if (entry.intersectionRatio < 0.05) {
+          pauseVideo(el);
+        }
+      });
+    }, { threshold: [0.05, 0.45] });
+    flowVideos.forEach(function (el) { flowObserver.observe(el); });
+  }
+
+  /* ---------- reveal on scroll, masked image reveals, line-by-line type ---------- */
+  var revealTargets = $$('.reveal, .mreveal');
+  if (calm() || !('IntersectionObserver' in win)) {
+    revealTargets.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+    revealTargets.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ---------- subtle parallax on masked images ---------- */
+  var parallaxImages = $$('.mreveal img');
+  function parallaxFrame() {
+    if (lowMotion()) return;
+    var vh = win.innerHeight;
+    parallaxImages.forEach(function (img) {
+      var box = img.parentNode.getBoundingClientRect();
+      if (box.bottom < -40 || box.top > vh + 40) return;
+      var progress = (box.top + box.height / 2 - vh / 2) / (vh / 2 + box.height / 2);
+      img.style.setProperty('--py', (progress * -0.055 * box.height).toFixed(1) + 'px');
+    });
+  }
+
+  /* ---------- top bar ---------- */
+  var topbar = $('#topbar');
+  var toneSections = $$('[data-tone]');
+  var lastScrollY = win.pageYOffset;
+  function topbarFrame() {
+    if (!topbar) return;
+    var probe = topbar.offsetHeight * 0.6, dark = true, i, rect;
+    for (i = 0; i < toneSections.length; i++) {
+      rect = toneSections[i].getBoundingClientRect();
+      if (rect.top <= probe && rect.bottom > probe) { dark = toneSections[i].getAttribute('data-tone') !== 'light'; break; }
+    }
+    topbar.classList.toggle('is-light', !dark);
+    var heroRect = hero ? hero.getBoundingClientRect() : { bottom: 0 };
+    topbar.classList.toggle('is-solid', heroRect.bottom <= topbar.offsetHeight + 1);
+    var y = win.pageYOffset, delta = y - lastScrollY;
+    if (!topbar.classList.contains('is-locked')) {
+      if (delta > 8 && y > 520) topbar.classList.add('is-hidden');
+      else if (delta < -8 || y < 520) topbar.classList.remove('is-hidden');
+    }
+    lastScrollY = y;
+  }
+
+  /* ---------- menu ---------- */
+  var menu = $('#menu'), menuBtn = $('#menuBtn');
+  if (menu) menu.hidden = true;
+  function openMenu() {
+    if (!menu) return;
+    showOverlay(menu);
+    menuBtn.setAttribute('aria-expanded', 'true');
+    menuBtn.setAttribute('aria-label', 'Close menu');
+    topbar.classList.add('is-locked', 'is-menu');
+    win.setTimeout(function () { var first = $('.menu__link', menu); if (first) first.focus({ preventScroll: true }); }, calm() ? 0 : 420);
+  }
+  function closeMenu(restoreFocus) {
+    if (!menu || menu.hidden) return;
+    hideOverlay(menu);
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.setAttribute('aria-label', 'Open menu');
+    topbar.classList.remove('is-locked', 'is-menu');
+    if (restoreFocus) menuBtn.focus();
+  }
+  if (menuBtn) {
+    menuBtn.addEventListener('click', function () { menu.hidden ? openMenu() : closeMenu(true); });
+    $$('.menu__link', menu).forEach(function (link) {
+      // the default anchor jump is kept: the page scrolls itself once the lock is released
+      link.addEventListener('click', function () { closeMenu(false); });
+    });
+  }
+
+  /* ---------- the walk: scroll-driven walkthrough through doorways ---------- */
+  var journey = $('#walk');
+  var scenes = journey ? $$('.scene', journey) : [];
+  var track = journey ? $('.journey__track', journey) : null;
+  var ticks = journey ? $$('.journey__tick', journey) : [];
+  var SCENES = scenes.length, HOLD = 0.56;
+  var doors = [ // doorway rectangle (fractions of the frame) the next room appears through, by outgoing scene
+    { l: 0.34, r: 0.34, t: 0.2 }, { l: 0.46, r: 0.22, t: 0.24 }, { l: 0.22, r: 0.46, t: 0.2 },
+    { l: 0.36, r: 0.36, t: 0.16 }, { l: 0.44, r: 0.26, t: 0.22 }, { l: 0.34, r: 0.34, t: 0.2 }
+  ];
+  scenes.forEach(function (scene) {
+    var veil = doc.createElement('div'), door = doc.createElement('div');
+    veil.className = 'scene__veil';
+    door.className = 'scene__door';
+    scene.appendChild(veil);
+    scene.appendChild(door);
+  });
+  var journeyOnScreen = true, lastActive = -1;
+  function sceneVideo(i) { return $('video', scenes[i]); }
+  function setSceneVisible(scene, visible) {
+    if ((scene.style.visibility !== 'hidden') === visible) return;
+    scene.style.visibility = visible ? 'visible' : 'hidden';
+    var video = $('video', scene);
+    if (lowMotion() || !video) return;
+    if (visible) {
+      if (video.dataset.loaded && video.readyState >= 2) { try { video.currentTime = 0; } catch (e) { /* not seekable yet */ } }
+      requestPlay(video);
+    } else {
+      pauseVideo(video);
+    }
+  }
+  function restScene(scene) {
+    scene.style.clipPath = '';
+    scene.style.zIndex = '';
+    scene.style.setProperty('--zoom', '');
+    $('.scene__veil', scene).style.opacity = '0';
+    $('.scene__door', scene).style.opacity = '0';
+  }
+  function journeyFrame() {
+    if (!track || lowMotion()) return;
+    var rect = track.getBoundingClientRect();
+    var span = rect.height - win.innerHeight;
+    var p = span > 0 ? clamp(-rect.top / span, 0, 1) * SCENES : 0;
+    var active = -1, i, scene, q, door, grow;
+    for (i = 0; i < SCENES; i++) {
+      scene = scenes[i];
+      var enters = i - (1 - HOLD), leaves = i + HOLD;
+      if (i === SCENES - 1) leaves = SCENES; // the last room holds until the section scrolls away
+      // the last room stays until the whole section has scrolled away
+      var gone = i === SCENES - 1 ? p > SCENES : p >= i + 1;
+      if (p < enters || gone) { setSceneVisible(scene, false); restScene(scene); continue; }
+      setSceneVisible(scene, true);
+      if (p < i) { // incoming through the doorway of the previous room
+        q = easeInOut((p - enters) / (1 - HOLD));
+        door = doors[i - 1] || doors[0];
+        grow = 1 - q;
+        restScene(scene);
+        scene.style.zIndex = '2';
+        scene.style.clipPath = 'inset(' + (door.t * 100 * grow).toFixed(2) + '% ' + (door.r * 100 * grow).toFixed(2) + '% 0% ' + (door.l * 100 * grow).toFixed(2) + '%)';
+        scene.style.setProperty('--zoom', (1 + 0.14 * (1 - q)).toFixed(4));
+        if (q >= 0.5) active = i; // its caption rises while the room is still being revealed
+      } else if (p < leaves) { // held: the room is simply there
+        restScene(scene);
+        active = i;
+      } else { // outgoing: the room darkens around the doorway we are walking through
+        active = i;
+        q = easeInOut((p - leaves) / (1 - HOLD));
+        door = doors[i] || doors[0];
+        restScene(scene);
+        scene.style.zIndex = '1';
+        scene.style.setProperty('--zoom', (1 + 0.12 * q).toFixed(4));
+        $('.scene__veil', scene).style.opacity = (0.5 * q).toFixed(3);
+        var opening = $('.scene__door', scene);
+        opening.style.top = (door.t * 100) + '%';
+        opening.style.left = (door.l * 100) + '%';
+        opening.style.right = (door.r * 100) + '%';
+        opening.style.bottom = '0';
+        opening.style.opacity = q.toFixed(3);
+      }
+    }
+    if (active !== lastActive) {
+      scenes.forEach(function (s, index) { s.classList.toggle('is-active', index === active); });
+      ticks.forEach(function (tick, index) { tick.classList.toggle('is-on', index === active); });
+      lastActive = active;
+    }
+    journey.classList.toggle('is-past', p > 0.4);
+  }
+  if (journey && 'IntersectionObserver' in win) {
+    var journeyObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        journeyOnScreen = entry.isIntersecting;
+        if (!journeyOnScreen) scenes.forEach(function (scene) { var video = $('video', scene); if (video) pauseVideo(video); });
+        else if (lastActive >= 0 && !lowMotion()) requestPlay(sceneVideo(lastActive));
+      });
+    }, { threshold: 0 });
+    journeyObserver.observe(track);
+  }
+
+  /* ---------- process timeline ---------- */
+  var steps = $('#steps');
+  function stepsFrame() {
+    if (!steps) return;
+    var rect = steps.getBoundingClientRect();
+    var p = clamp((win.innerHeight * 0.78 - rect.top) / rect.height, 0, 1);
+    steps.style.setProperty('--p', p.toFixed(4));
+    $$('.step', steps).forEach(function (step) {
+      step.classList.toggle('is-past', step.getBoundingClientRect().top < win.innerHeight * 0.78);
+    });
+  }
+
+  /* ---------- one scroll loop for everything that follows the page ---------- */
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    journeyFrame();
+    topbarFrame();
+    parallaxFrame();
+    stepsFrame();
+  }
+  function requestFrame() { if (!ticking) { ticking = true; win.requestAnimationFrame(frame); } }
+  win.addEventListener('scroll', requestFrame, { passive: true });
+  win.addEventListener('resize', requestFrame);
+  if (reducedQuery.addEventListener) {
+    reducedQuery.addEventListener('change', function () {
+      if (reducedQuery.matches) { root.classList.add('low-motion'); pauseAllVideos(); }
+      frame();
+    });
+  }
+  function resetWalk() { // required when the motion mode changes at run-time
+    lastActive = -1;
+    scenes.forEach(function (scene) { restScene(scene); scene.style.visibility = ''; scene.classList.remove('is-active'); });
+    requestFrame();
+  }
+  if (lowMotion()) scenes.forEach(function (scene) { scene.classList.add('is-active'); });
+  else resetWalk();
+
+  /* ---------- headings that must never wrap or overflow ---------- */
+  var fitTargets = $$('[data-fit]');
+  function fitText() {
+    fitTargets.forEach(function (el) {
+      el.style.fontSize = '';
+      var size = parseFloat(win.getComputedStyle(el).fontSize), guard = 0;
+      while (el.scrollWidth > el.clientWidth + 1 && size > 24 && guard < 12) {
+        size *= 0.94;
+        el.style.fontSize = size.toFixed(1) + 'px';
+        guard++;
+      }
+    });
+  }
+  fitText();
+  win.addEventListener('resize', fitText);
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(fitText);
+
+  /* ---------- menu / overlay keyboard behaviour ---------- */
+  doc.addEventListener('keydown', function (e) {
+    var top = overlayStack[overlayStack.length - 1];
+    if (!top) return;
+    trapFocus(top, e);
+    if (e.key === 'Escape') {
+      if (top === menu) closeMenu(true);
+      else if (top.id === 'viewer') closeViewer();
+      else if (top.classList.contains('sheet')) closeSheet(top);
+      else if (top.classList.contains('case')) closeCase(top);
+    }
+  });
+
+  /* ---------- before / after slider ---------- */
+  var baFrame = $('#baFrame'), baHandle = $('#baHandle');
+  if (baFrame && baHandle) {
+    var baValue = 50;
+    function setCompare(value) {
+      baValue = clamp(value, 0, 100);
+      baFrame.style.setProperty('--x', baValue.toFixed(2) + '%');
+      baHandle.setAttribute('aria-valuenow', String(Math.round(baValue)));
+      var text = baValue < 12 ? 'Mostly before' : baValue > 88 ? 'Mostly after' : baValue === 50 ? 'Half and half' : 'Handle at ' + Math.round(baValue) + ' per cent';
+      baHandle.setAttribute('aria-valuetext', text);
+    }
+    function fromPointer(e) {
+      var rect = baFrame.getBoundingClientRect();
+      setCompare(((e.clientX - rect.left) / rect.width) * 100);
+    }
+    var dragging = false, startX = 0, startY = 0, moved = false;
+    baFrame.addEventListener('pointerdown', function (e) {
+      if (e.button !== undefined && e.button !== 0) return;
+      dragging = true; moved = false; startX = e.clientX; startY = e.clientY;
+      baFrame.classList.add('is-dragging');
+      try { baFrame.setPointerCapture(e.pointerId); } catch (err) { /* already captured */ }
+      fromPointer(e);
+    });
+    baFrame.addEventListener('pointermove', function (e) {
+      if (!dragging) return;
+      if (Math.abs(e.clientX - startX) > 4 || Math.abs(e.clientY - startY) > 4) moved = true;
+      fromPointer(e);
+    });
+    function endDrag() { dragging = false; baFrame.classList.remove('is-dragging'); }
+    baFrame.addEventListener('pointerup', function (e) { if (moved) baHandle.focus({ preventScroll: true }); endDrag(); });
+    baFrame.addEventListener('pointercancel', endDrag);
+    baHandle.addEventListener('keydown', function (e) {
+      var step = e.shiftKey ? 10 : 4;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') { setCompare(baValue - step); e.preventDefault(); }
+      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { setCompare(baValue + step); e.preventDefault(); }
+      else if (e.key === 'Home') { setCompare(0); e.preventDefault(); }
+      else if (e.key === 'End') { setCompare(100); e.preventDefault(); }
+    });
+    setCompare(50);
+  }
+
+  /* ---------- material library ---------- */
+  var MATERIALS = {
+    wood: { name: 'Walnut', desc: 'A dense, close-grained hardwood that deepens from honey to a cool chocolate as it ages. Used in large, quiet panels, its grain reads as texture rather than pattern.', uses: 'Wall panelling, doors, wardrobes, dining tables' },
+    marble: { name: 'Marble', desc: 'A stone that is cool to the touch and different in every slab. Honed rather than polished in living areas, where a soft sheen wears better than a mirror finish.', uses: 'Flooring, kitchen worktops, vanity tops, feature walls' },
+    stone: { name: 'Sandstone', desc: 'A warm, slightly gritty stone that, like all masonry, takes in heat slowly and gives it back slowly. A comfortable surface in a hot, humid climate.', uses: 'Flooring, veranda paving, stair treads, feature walls' },
+    metal: { name: 'Brass and bronze', desc: 'Living finishes. They dull, darken and take on the marks of touch, so they are used where that change is welcome and protected where it is not.', uses: 'Handles, trims, inlays, lighting, stair rails' },
+    fabric: { name: 'Linen and muga silk', desc: 'Natural fibres chosen for how they drape and how they age. Breathable weaves matter as much as colour in a humid climate.', uses: 'Upholstery, curtains, cushions, bed linen' },
+    glass: { name: 'Glass', desc: 'Clear glass for the outlook, reeded or frosted glass where daylight is wanted without the view. The frames matter as much as the panes.', uses: 'Windows, partitions, shower screens, cabinet fronts' }
+  };
+  var materialOrder = ['wood', 'marble', 'stone', 'metal', 'fabric', 'glass'];
+  var materialSheet = $('#materialSheet'), materialIndex = 0, sheetFocus = {};
+  function renderMaterial(index) {
+    materialIndex = (index + materialOrder.length) % materialOrder.length;
+    var key = materialOrder[materialIndex], data = MATERIALS[key], tile = $('[data-material="' + key + '"] img');
+    var image = $('#sheetImg');
+    if (image) {
+      image.src = tile ? (tile.currentSrc || tile.src) : '';
+      image.alt = 'Conceptual sample: ' + data.name.toLowerCase();
+      image.style.animation = 'none'; // the slow push-in restarts with every sample
+      void image.offsetWidth;
+      image.style.animation = '';
+    }
+    $('#sheetKicker').textContent = 'Material 0' + (materialIndex + 1) + ' of 0' + materialOrder.length;
+    $('#sheetName').textContent = data.name;
+    $('#sheetDesc').textContent = data.desc;
+    $('#sheetUsesList').textContent = data.uses;
+  }
+  function openSheet(sheet, trigger) {
+    if (!sheet) return;
+    sheetFocus[sheet.id] = trigger || null;
+    showOverlay(sheet);
+    win.setTimeout(function () { var close = $('[data-close-sheet]', sheet); if (close) close.focus({ preventScroll: true }); }, calm() ? 0 : 620);
+  }
+  function closeSheet(sheet) {
+    if (!sheet) return;
+    hideOverlay(sheet);
+    var trigger = sheetFocus[sheet.id];
+    if (trigger) { trigger.focus({ preventScroll: true }); sheetFocus[sheet.id] = null; }
+  }
+  $$('[data-material]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      renderMaterial(Math.max(0, materialOrder.indexOf(button.getAttribute('data-material'))));
+      openSheet(materialSheet, button);
+    });
+  });
+  $$('[data-sheet-dir]').forEach(function (button) {
+    button.addEventListener('click', function () { renderMaterial(materialIndex + Number(button.getAttribute('data-sheet-dir'))); });
+  });
+  $$('[data-close-sheet]').forEach(function (button) {
+    button.addEventListener('click', function () { closeSheet(button.closest('.sheet')); });
+  });
+  $$('[data-notice]').forEach(function (button) {
+    button.addEventListener('click', function () { openSheet($('#noticeSheet'), button); });
+  });
+
+  /* ---------- services accordion ---------- */
+  $$('.acc__head').forEach(function (head, index) {
+    var item = head.closest('.acc__item');
+    if (index === 0) { item.classList.add('is-open'); head.setAttribute('aria-expanded', 'true'); }
+    head.addEventListener('click', function () {
+      var open = !item.classList.contains('is-open');
+      item.classList.toggle('is-open', open);
+      head.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* ---------- case studies ---------- */
+  var caseViews = $$('.case');
+  var currentCase = null, baseTitle = doc.title;
+  var caseDepth = 0; // how many case entries this page has pushed onto history (0 when the visitor landed on a case address directly)
+  function findCase(id) { return caseViews.filter(function (el) { return el.id === id; })[0] || null; }
+  function openCase(id, push) {
+    var target = findCase(id);
+    if (!target) return;
+    var previous = currentCase;
+    if (previous === target) { target.scrollTop = 0; return; }
+    currentCase = target;
+    target.scrollTop = 0;
+    target.style.zIndex = previous ? '101' : '';
+    showOverlay(target);
+    doc.title = target.getAttribute('data-title') + ' · PRA Group concept';
+    if (push && win.history && win.history.pushState) {
+      caseDepth += 1;
+      win.history.pushState({ case: id, depth: caseDepth }, '', '#' + target.getAttribute('data-route'));
+    }
+    var settle = function () {
+      if (previous && previous !== currentCase) { hideOverlay(previous, true); previous.style.zIndex = ''; }
+      else if (!previous) { var back = $('[data-close-case]', target); if (back) back.focus({ preventScroll: true }); }
+      requestFrame();
+    };
+    if (previous && !calm()) win.setTimeout(settle, 560); else settle();
+  }
+  function closeCase(view) {
+    if (!view) return;
+    if (currentCase === view) currentCase = null;
+    hideOverlay(view);
+    view.style.zIndex = '';
+    if (!$$('.case:not([hidden])').length) doc.title = baseTitle;
+    // The close button leaves every case opened in this visit, not just the last one: stepping back to the
+    // previous study is what the browser's own back button is for. A direct landing has nothing beneath it,
+    // so there the address is only cleared.
+    if (caseDepth > 0 && win.history && win.history.state && win.history.state.case) win.history.go(-caseDepth);
+    else if (win.history && win.history.replaceState && location.hash.indexOf('#/') === 0) win.history.replaceState({}, '', location.pathname + location.search);
+    caseDepth = 0;
+    requestFrame();
+  }
+  $$('a[href^="#study-"], a[href^="#record-"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var id = link.getAttribute('href').slice(1);
+      if (!findCase(id)) return;
+      e.preventDefault();
+      openCase(id, true);
+    });
+  });
+  $$('[data-close-case]').forEach(function (button) {
+    button.addEventListener('click', function () { closeCase(button.closest('.case')); });
+  });
+  function route() {
+    var state = win.history && win.history.state;
+    caseDepth = state && state.case && state.depth ? state.depth : 0;
+    if (state && state.case && findCase(state.case)) { openCase(state.case, false); return; }
+    if (currentCase) closeCase(currentCase);
+    if (location.hash.indexOf('#/') === 0) {
+      var id = caseViews.filter(function (el) { return el.getAttribute('data-route') === location.hash.slice(1); })[0];
+      if (id) {
+        openCase(id.id, false);
+        if (win.history && win.history.replaceState) win.history.replaceState({ case: id.id, depth: 0 }, '', location.href);
+      }
+    }
+  }
+  win.addEventListener('popstate', route);
+
+  /* ---------- fullscreen viewer ---------- */
+  var viewer = $('#viewer'), viewerImg = $('#viewerImg'), viewerStage = $('#viewerStage');
+  var viewerList = [], viewerIndex = 0, viewerScale = 1, viewerX = 0, viewerY = 0, viewerReturnFocus = null;
+  function paintViewer(animate) {
+    if (!viewerImg) return;
+    viewerImg.style.transition = animate && !calm() ? 'transform .35s cubic-bezier(.16,1,.3,1)' : 'none';
+    viewerImg.style.transform = 'translate3d(' + viewerX.toFixed(1) + 'px,' + viewerY.toFixed(1) + 'px,0) scale(' + viewerScale.toFixed(3) + ')';
+    $('#viewerCount').textContent = (viewerIndex + 1) + ' / ' + viewerList.length;
+    $('#viewerPrev').style.visibility = viewerIndex > 0 ? 'visible' : 'hidden';
+    $('#viewerNext').style.visibility = viewerIndex < viewerList.length - 1 ? 'visible' : 'hidden';
+  }
+  function resetZoom() { viewerScale = 1; viewerX = 0; viewerY = 0; }
+  function showViewerImage(index) {
+    viewerIndex = clamp(index, 0, viewerList.length - 1);
+    resetZoom();
+    viewerImg.src = viewerList[viewerIndex].src;
+    viewerImg.alt = viewerList[viewerIndex].alt || '';
+    paintViewer(false);
+  }
+  function openViewer(list, index, trigger) {
+    if (!viewer || !list.length) return;
+    viewerList = list;
+    viewerReturnFocus = trigger || null;
+    showOverlay(viewer);
+    showViewerImage(index);
+    win.setTimeout(function () { $('#viewerClose').focus({ preventScroll: true }); }, 0);
+  }
+  function closeViewer() {
+    hideOverlay(viewer);
+    resetZoom();
+    if (viewerReturnFocus) { viewerReturnFocus.focus({ preventScroll: true }); viewerReturnFocus = null; }
+  }
+  $('#viewerClose').addEventListener('click', closeViewer);
+  $('#viewerPrev').addEventListener('click', function () { showViewerImage(viewerIndex - 1); });
+  $('#viewerNext').addEventListener('click', function () { showViewerImage(viewerIndex + 1); });
+  var pointers = {}, pinch = null, panStart = null, lastTap = { time: 0, x: 0, y: 0 };
+  function pointerList() { return Object.keys(pointers).map(function (k) { return pointers[k]; }); }
+  function toggleZoom(x, y) {
+    if (viewerScale > 1) resetZoom();
+    else {
+      viewerScale = 2.5;
+      viewerX = -(x - win.innerWidth / 2) * 1.5;
+      viewerY = -(y - win.innerHeight / 2) * 1.5;
+    }
+    paintViewer(true);
+  }
+  viewerStage.addEventListener('pointerdown', function (e) {
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (Object.keys(pointers).length === 2) {
+      var pts = pointerList();
+      pinch = { dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1, scale: viewerScale };
+      panStart = null;
+    } else {
+      panStart = { x: e.clientX, y: e.clientY, vx: viewerX, vy: viewerY, moved: false };
+    }
+    try { viewerStage.setPointerCapture(e.pointerId); } catch (err) { /* already captured */ }
+  });
+  viewerStage.addEventListener('pointermove', function (e) {
+    if (!pointers[e.pointerId]) return;
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var pts = pointerList();
+    if (pts.length >= 2 && pinch) {
+      viewerScale = clamp(pinch.scale * (Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) / pinch.dist), 1, 4);
+      if (viewerScale === 1) resetZoom();
+      paintViewer(false);
+    } else if (panStart) {
+      var dx = e.clientX - panStart.x, dy = e.clientY - panStart.y;
+      if (Math.hypot(dx, dy) > 6) panStart.moved = true;
+      viewer.classList.add('is-dragging');
+      if (viewerScale > 1) {
+        viewerX = panStart.vx + dx;
+        viewerY = panStart.vy + dy;
+        paintViewer(false);
+      } else if (panStart.moved) {
+        // not zoomed: the picture leans a little with the finger to show it can be swiped
+        viewerImg.style.transform = 'translate3d(' + (dx * 0.3).toFixed(1) + 'px,0,0) scale(1)';
+      }
+    }
+  });
+  viewerStage.addEventListener('pointerup', function (e) {
+    var wasPinch = pointers[e.pointerId] && Object.keys(pointers).length >= 2;
+    delete pointers[e.pointerId];
+    viewer.classList.remove('is-dragging');
+    if (Object.keys(pointers).length < 2) pinch = null;
+    if (!panStart || wasPinch) { panStart = null; return; }
+    var dx = e.clientX - panStart.x, now = Date.now();
+    if (!panStart.moved) {
+      if (now - lastTap.time < 320 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 28) toggleZoom(e.clientX, e.clientY);
+      lastTap = { time: now, x: e.clientX, y: e.clientY };
+    } else if (viewerScale === 1) {
+      if (Math.abs(dx) > 48) showViewerImage(viewerIndex + (dx < 0 ? 1 : -1));
+      else paintViewer(true);
+    }
+    panStart = null;
+  });
+  viewerStage.addEventListener('pointercancel', function (e) {
+    delete pointers[e.pointerId];
+    panStart = null;
+    pinch = null;
+    viewer.classList.remove('is-dragging');
+    paintViewer(false);
+  });
+  $$('.gallery__item').forEach(function (item) {
+    item.addEventListener('click', function () {
+      var gallery = item.closest('[data-gallery]');
+      if (!gallery) return;
+      var list = $$('.gallery__item img', gallery).map(function (img) { return { src: img.currentSrc || img.src, alt: img.alt }; });
+      openViewer(list, Number(item.getAttribute('data-viewer')) || 0, item);
+    });
+  });
+
+  /* ---------- enquiry form (demonstration only: nothing is sent or stored) ---------- */
+  var form = $('#enquiry');
+  function normalisePhone(value) {
+    var digits = value.replace(/[\s\-().]/g, '');
+    if (digits.charAt(0) === '+') digits = digits.slice(1);
+    if (digits.length === 12 && digits.indexOf('91') === 0) digits = digits.slice(2);   // +91 mobile
+    if (digits.length === 11 && digits.charAt(0) === '0' && digits.charAt(1) !== '0') {
+      // 0 + 10-digit mobile entered with a trunk prefix, or a landline with a two-digit STD code
+      if (/^0[6-9]\d{9}$/.test(digits)) digits = digits.slice(1);
+    }
+    return digits;
+  }
+  function validPhone(value) {
+    var d = normalisePhone(value);
+    return /^[6-9]\d{9}$/.test(d) || /^0\d{2,4}\d{6,8}$/.test(d);   // Indian mobile, or landline with STD code
+  }
+  function setFieldState(id, message) {
+    var field = $('#f-' + id), input = $('#in-' + id), error = $('#err-' + id);
+    if (!field || !input) return;
+    field.classList.toggle('is-invalid', Boolean(message));
+    input.setAttribute('aria-invalid', message ? 'true' : 'false');
+    error.textContent = message || '';
+  }
+  function validateField(id) {
+    var input = $('#in-' + id), value = input ? input.value.trim() : '', message = '';
+    if (id === 'name') {
+      if (!value) message = 'Please tell us your name.';
+      else if (value.length < 2) message = 'That name looks too short.';
+    } else if (id === 'phone') {
+      if (!value) message = 'Please add a phone number so the studio can reply.';
+      else if (!validPhone(value)) message = 'Enter a 10-digit Indian mobile number, or a landline with its STD code.';
+    } else if (id === 'interest') {
+      if (!value) message = 'Please choose the service you are interested in.';
+    }
+    setFieldState(id, message);
+    return !message;
+  }
+  ['name', 'phone', 'interest'].forEach(function (id) {
+    var input = $('#in-' + id);
+    if (!input) return;
+    input.addEventListener('blur', function () { if (input.value.trim()) validateField(id); });
+    input.addEventListener('input', function () { setFieldState(id, ''); });
+  });
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var results = ['name', 'phone', 'interest'].map(validateField);
+      if (results.indexOf(false) >= 0) {
+        var firstInvalid = $('.is-invalid input, .is-invalid select', form);
+        if (firstInvalid) firstInvalid.focus();
+        toast('Please check the highlighted fields.');
+        return;
+      }
+      var name = $('#in-name').value.trim().split(/\s+/)[0];
+      name = name.charAt(0).toUpperCase() + name.slice(1);
+      $('#doneName').textContent = name;
+      form.hidden = true;
+      var done = $('#formDone');
+      done.hidden = false;
+      done.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth', block: 'center' });
+      done.focus({ preventScroll: true });
+      toast('Enquiry checked. Nothing was sent.');
+    });
+  }
+
+  /* ---------- start ---------- */
+  topbarFrame();
+  fitText();
+  runOpening();
+  if (!doc.hidden) requestFrame();
+  route();
+  win.addEventListener('load', function () { requestFrame(); fitText(); });
+})();
+
+</script>
+</body>
+</html>
